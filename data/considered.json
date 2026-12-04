@@ -1752,6 +1752,22 @@
       "author": "ogasurfproject-jpg",
       "class": "C",
       "reason": "asks for the own_statement field on three rows and gives the three links; reports no new run"
+    },
+    {
+      "comment_id": "7417733355",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417733355",
+      "date": "2026-12-04T16:38:31Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "our own reply to ogasurfproject-jpg about the own_statement field and index v1.2; no run"
+    },
+    {
+      "comment_id": "7420062534",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7420062534",
+      "date": "2026-12-04T18:12:00Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "gives five own_statement links for their own rows; reports no new run"
     }
   ]
 }

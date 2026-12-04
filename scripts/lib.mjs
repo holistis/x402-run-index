@@ -7,7 +7,7 @@ export const COMMENT_URL = (id) => `https://github.com/${REPO}/issues/${ISSUE}#i
 export const ISSUE_API_URL = `https://api.github.com/repos/${REPO}/issues/${ISSUE}`;
 
 // The versions of this index that a row can say it was first listed in.
-export const VERSIONS = ['v0 (2026-12-03)', 'v1 (2026-12-04)', 'v1.1 (2026-12-04)', 'v1.2 (2026-12-04)'];
+export const VERSIONS = ['v0 (2026-12-03)', 'v1 (2026-12-04)', 'v1.1 (2026-12-04)', 'v1.2 (2026-12-04)', 'v1.2.1 (2026-12-04)'];
 export const ROW_KEYS = ['comment_id', 'url', 'date', 'runner', 'addressed_to', 'figures', 'not_figures', 'pins', 'body_sha256', 'note', 'own_statement', 'listed_since'];
 export const CONSIDERED_KEYS = ['comment_id', 'url', 'date', 'author', 'class', 'reason'];
 
