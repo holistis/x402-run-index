@@ -1,0 +1,82 @@
+# x402-run-index
+
+An index of the conformance suite runs that people posted in [x402-foundation/tsc issue 4](https://github.com/x402-foundation/tsc/issues/4). Each row points at one comment. The comment is the source; this repository only says where to look.
+
+It lists 90 comments by 9 runners, posted from 2026-09-24 to 2026-12-02.
+
+The table is in [INDEX.md](INDEX.md). The data is in [data/runs.json](data/runs.json). At the snapshot of 4 December 2026 (`source` in data/runs.json), every comment of the issue that is not a row is in [data/considered.json](data/considered.json), with a class and a one-line reason.
+
+## The rule
+
+A comment is a row when all four hold:
+
+1. It is a comment on x402-foundation/tsc issue 4.
+2. Its author ran the suite or vector set and reports that run. A comment that summarizes, thanks, lists or acknowledges someone else's run is not a row, and neither is a proposal that reports no run of its own.
+3. It contains at least one result written `a/b` or `a of b`, where both numbers are at least 2. Other forms, such as "all 30 agree" or "28 tests pass", do not count; such comments are listed as class B in data/considered.json so that a runner can claim them.
+4. It names the commit, tag or version the run was made at. A pull request number alone is not enough.
+
+The scripts check the form of parts 1, 3 and 4 for every row: the comment is on issue 4, the figures recorded for the row are exactly the `a/b` or `a of b` figures (both numbers at least 2) that the comment holds, and the pins recorded for the row are exactly the commit-like tokens, or the version number, that the comment holds, and there is at least one. Whether a figure is the runner's own result (part 2), and whether a token is the commit the run was made at (part 4), are judgments made by reading each comment. That is why the comments that came close are listed in data/considered.json with the reason they are not a row.
+
+Two rows of the first draft (v0) named only a pull request. By part 4 they are not rows. They are in data/considered.json as class B, and they come back when the runner names a commit, tag or version.
+
+The index does not tell apart a run by an outside implementer from a run that a suite owner made of their own suite. That is a judgment about independence, and this index makes none.
+
+## What a row holds
+
+| Field | Meaning |
+|---|---|
+| `comment_id`, `url` | The comment. |
+| `date` | When the comment was created, as the GitHub API gives it (UTC). |
+| `runner` | The GitHub account that posted the comment. |
+| `addressed_to` | The first account the comment mentions with `@`. Often the owner of the suite that was run, not always. May be empty. |
+| `figures` | Every `a/b` or `a of b` figure in the comment, verbatim and in order. It is what the online check looks for in the comment, not a score. Some figures may be results of other people that the runner quotes, or measurements that are not suite runs. Link targets and lists of RFC numbers are not read. Read the comment. |
+| `not_figures` | Present when a hit of the figure pattern is not a figure, for example a date such as 10/12. One entry removes one hit. |
+| `pins` | Commit-like tokens (7 to 40 hex characters with a letter and a digit) in the comment, exactly as the script finds them, plus a version number where that is the only pin. Some of them are file hashes rather than commits. |
+| `body_sha256` | SHA-256 of the comment body as the GitHub API returns it (`GET /repos/x402-foundation/tsc/issues/comments/{id}`). It lets anyone see when a comment was edited later. We keep no copy of anyone's comment; the reasons in data/considered.json may quote a few words of one. |
+| `note` | Present when a row needs a remark. It is text written by us, and the scripts do not check it against anything. |
+| `listed_since` | The version of this index in which the row first appeared. |
+
+There is no result column on purpose: runs get re-scored as suites change, and the comment, not this table, is where a figure and its history live.
+
+## What this index does not show
+
+- It does not judge the independence or the quality of any run.
+- Where a comment calls a run clean-room, that is the runner's own word. This index neither confirms nor disputes it.
+- We re-ran nothing. A row says that a comment reporting a run exists, with the fields above. It does not say the run is right.
+- A row is a comment, not a run. A comment may report several runs, and a later comment may correct an earlier one.
+- The recorded figures and pins are what the comment holds, not scores. They include results that the runner quotes from others, controls, and other numbers written as a/b.
+- Runners often state limits of their own run in the comment, for example that they had read the other side's README first. Those statements stay in the comments. This index neither repeats nor weighs them, except where a row carries a note.
+
+## Checking it yourself
+
+Node 20 or later, no dependencies.
+
+```sh
+node scripts/verify.mjs            # offline: data, README count and INDEX.md agree
+node scripts/verify.mjs --online   # also reads every comment of the issue from the GitHub API
+node scripts/build.mjs             # rebuilds INDEX.md from data/runs.json
+node --test                        # the tests, offline
+```
+
+The online check uses `GITHUB_TOKEN` when it is set, and the `gh` command line tool otherwise. It reads all comments of the issue, 100 per page. For every row it checks the author, the creation time, that the comment is on issue 4, that the recorded figures and pins are exactly what the comment holds, and the first mention. A comment edited since it was recorded is reported as a note with what differs, not hidden; a row whose comment shows no edit but whose hash differs is an error. For every comment in data/considered.json it checks author and creation time. A comment of the issue that is neither a row nor in data/considered.json is an error when its id is not above the newest comment classified at the snapshot (`newest_comment_id`), and a note when it is above it, which means it was posted later.
+
+In CI the offline tests run on Node 20 and 24. The online check is a separate job that does not block, because the GitHub API can fail for reasons that have nothing to do with the data.
+
+## Adding, removing or correcting a row
+
+- A runner who has a missing run can post the link in issue 4 or open an issue here. The row is added if it meets the rule; if it does not, the reason is written in data/considered.json.
+- A runner can ask for their own rows to be removed or reworded, here or in issue 4. Such a request is followed.
+- Anyone who finds a wrong row can open an issue.
+
+Corrections are made in public. The old text stays visible: in the git history, and in the changelog below, which keeps the earlier wording next to the new one.
+
+## Changelog
+
+- v1, 4 December 2026. Read all 301 comments of the issue one by one, with the rule above written down first. Added the 7 rows that babyblueviper1 and Tetsurohhori pointed out and 32 more that meet the rule, 90 rows in all. Two v0 rows moved to class B because they name only a pull request (comments 5884076766 and 5901161665). One addressee corrected: comment 6449737803 was listed in v0 with no addressee; its first mention is actaseal. Old text: "2026-10-27 | maximusrufus | - | 6449737803". The v0 comment in issue 4 remains as it was posted.
+- v0, 3 December 2026. Posted as a comment in issue 4: 53 rows found by a script. The doubtful ones were read, and five that were thanks, a proposal or an audit were left out.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The comments themselves belong to their authors; this repository holds links, figures, pins, hashes, and our own short notes and reasons.
+
+Cite as: github.com/holistis/x402-run-index, 4 December 2026.

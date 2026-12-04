@@ -1,0 +1,15 @@
+{
+  "name": "x402-run-index",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Index of the conformance suite runs posted in x402-foundation/tsc issue 4",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "verify:online": "node scripts/verify.mjs --online"
+  }
+}

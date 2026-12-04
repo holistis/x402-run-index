@@ -1,0 +1,1693 @@
+{
+  "note": "Comments of the issue that are not rows, with the class and the reason. B: could be a row, a reader may judge otherwise. C: not a run under the rule.",
+  "comments": [
+    {
+      "comment_id": "5094617711",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5094617711",
+      "date": "2026-07-27T17:31:14Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5123484993",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5123484993",
+      "date": "2026-07-29T21:20:24Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5159275835",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5159275835",
+      "date": "2026-08-02T16:35:56Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5167591571",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5167591571",
+      "date": "2026-08-03T14:20:49Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5196144852",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5196144852",
+      "date": "2026-08-05T19:06:03Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5319694689",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5319694689",
+      "date": "2026-08-17T20:10:17Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "reports a blind test of its own canonicalizer by someone else (57/57), no pin; a third party summary"
+    },
+    {
+      "comment_id": "5333255626",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5333255626",
+      "date": "2026-08-18T19:49:30Z",
+      "author": "shunhe-wang",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5333346956",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5333346956",
+      "date": "2026-08-18T19:58:18Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5342013688",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5342013688",
+      "date": "2026-08-19T12:19:59Z",
+      "author": "nonlinearity",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5343750893",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5343750893",
+      "date": "2026-08-19T14:43:59Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "suite author reports agreement between its own two engines (49/49); no commit, tag or version"
+    },
+    {
+      "comment_id": "5344171584",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5344171584",
+      "date": "2026-08-19T15:17:47Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "refers to its own earlier 57/57 and to another suite; no run reported"
+    },
+    {
+      "comment_id": "5344614046",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5344614046",
+      "date": "2026-08-19T15:54:16Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5364397139",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5364397139",
+      "date": "2026-08-21T02:19:21Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5379712576",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5379712576",
+      "date": "2026-08-22T10:13:13Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5403271678",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5403271678",
+      "date": "2026-08-25T00:22:59Z",
+      "author": "meloliva14",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5403654974",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5403654974",
+      "date": "2026-08-25T01:09:51Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5410703463",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5410703463",
+      "date": "2026-08-25T12:57:21Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5413134076",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5413134076",
+      "date": "2026-08-25T15:59:24Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5418703290",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5418703290",
+      "date": "2026-08-26T00:04:48Z",
+      "author": "meloliva14",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5420578180",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5420578180",
+      "date": "2026-08-26T04:24:08Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5539711120",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5539711120",
+      "date": "2026-09-04T11:21:26Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5546673945",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5546673945",
+      "date": "2026-09-04T21:30:48Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5549803975",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5549803975",
+      "date": "2026-09-05T05:54:06Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5646876128",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5646876128",
+      "date": "2026-09-12T15:37:12Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5673343148",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5673343148",
+      "date": "2026-09-15T01:36:29Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5673384579",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5673384579",
+      "date": "2026-09-15T01:41:55Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5675217779",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5675217779",
+      "date": "2026-09-15T05:26:50Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5680248416",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5680248416",
+      "date": "2026-09-15T12:35:34Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5684888406",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5684888406",
+      "date": "2026-09-15T17:26:58Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5687007231",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5687007231",
+      "date": "2026-09-15T19:37:05Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5690566691",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5690566691",
+      "date": "2026-09-16T01:19:18Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5690879955",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5690879955",
+      "date": "2026-09-16T01:59:38Z",
+      "author": "meloliva14",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5703478059",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5703478059",
+      "date": "2026-09-16T19:41:22Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5705775300",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5705775300",
+      "date": "2026-09-16T23:03:31Z",
+      "author": "meloliva14",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5707338873",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5707338873",
+      "date": "2026-09-17T02:06:20Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5739051231",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5739051231",
+      "date": "2026-09-19T03:37:26Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5739096454",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5739096454",
+      "date": "2026-09-19T03:44:12Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5743052574",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5743052574",
+      "date": "2026-09-19T15:25:58Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5744829856",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5744829856",
+      "date": "2026-09-19T19:49:31Z",
+      "author": "meloliva14",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5746124830",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5746124830",
+      "date": "2026-09-19T23:31:16Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5747078040",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5747078040",
+      "date": "2026-09-20T02:34:21Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5747158212",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5747158212",
+      "date": "2026-09-20T02:51:32Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5747600440",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5747600440",
+      "date": "2026-09-20T04:23:53Z",
+      "author": "meloliva14",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5747694561",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5747694561",
+      "date": "2026-09-20T04:46:28Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5747884207",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5747884207",
+      "date": "2026-09-20T05:31:29Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5749074452",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5749074452",
+      "date": "2026-09-20T09:54:44Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5750229909",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5750229909",
+      "date": "2026-09-20T13:53:39Z",
+      "author": "meloliva14",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5802011749",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5802011749",
+      "date": "2026-09-23T20:01:08Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5808537300",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5808537300",
+      "date": "2026-09-24T05:55:45Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5810173819",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5810173819",
+      "date": "2026-09-24T07:57:22Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5811359297",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5811359297",
+      "date": "2026-09-24T09:17:54Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5811373912",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5811373912",
+      "date": "2026-09-24T09:18:50Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5814470821",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5814470821",
+      "date": "2026-09-24T12:51:28Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5816886977",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5816886977",
+      "date": "2026-09-24T15:16:20Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "a corpus text proposal; 8 of 12 describes another repository's mutation suite"
+    },
+    {
+      "comment_id": "5817862024",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5817862024",
+      "date": "2026-09-24T16:16:12Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5818151119",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5818151119",
+      "date": "2026-09-24T16:34:47Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5818475949",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5818475949",
+      "date": "2026-09-24T16:56:39Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5819312305",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5819312305",
+      "date": "2026-09-24T17:54:22Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5820698097",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5820698097",
+      "date": "2026-09-24T19:23:05Z",
+      "author": "StillOSdev",
+      "class": "B",
+      "reason": "counts raises on 30 inputs the runner built and did not publish (22 of 30); the only pin is the verifier version 0.1.0"
+    },
+    {
+      "comment_id": "5822193614",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5822193614",
+      "date": "2026-09-24T21:02:22Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5823577862",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5823577862",
+      "date": "2026-09-24T22:56:05Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5826436133",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5826436133",
+      "date": "2026-09-25T03:57:47Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5826946962",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5826946962",
+      "date": "2026-09-25T04:51:38Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5827285607",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5827285607",
+      "date": "2026-09-25T05:25:26Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5834424172",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5834424172",
+      "date": "2026-09-25T14:51:38Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5837288024",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5837288024",
+      "date": "2026-09-25T18:15:28Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5839255184",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5839255184",
+      "date": "2026-09-25T20:39:03Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5840546440",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5840546440",
+      "date": "2026-09-25T22:29:39Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "reports \"28 tests pass\" and five vectors matching, at 8870fa6; no a/b figure"
+    },
+    {
+      "comment_id": "5842824265",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5842824265",
+      "date": "2026-09-26T03:35:50Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5857183281",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5857183281",
+      "date": "2026-09-27T15:26:42Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5857581665",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5857581665",
+      "date": "2026-09-27T16:16:19Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5865535036",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5865535036",
+      "date": "2026-09-28T07:38:03Z",
+      "author": "robertolocatelli81-dev",
+      "class": "B",
+      "reason": "the only count is 4 of 7 disagreements on inputs chosen to find disagreement; the author says it is not a rate; \"30 tests, OK\" has no a/b"
+    },
+    {
+      "comment_id": "5867907111",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5867907111",
+      "date": "2026-09-28T10:13:18Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "reports \"all seven reproduce\" and \"6 of your 7 inputs\" at c877213; no a/b figure in the accepted form"
+    },
+    {
+      "comment_id": "5872900506",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5872900506",
+      "date": "2026-09-28T15:14:33Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5877978081",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5877978081",
+      "date": "2026-09-28T20:32:54Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5878610683",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5878610683",
+      "date": "2026-09-28T21:08:09Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5878829986",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5878829986",
+      "date": "2026-09-28T21:19:04Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5880544268",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5880544268",
+      "date": "2026-09-28T23:22:58Z",
+      "author": "TKCollective",
+      "class": "B",
+      "reason": "own regression suite, \"241 tests pass\" at version 0.1.2; no a/b figure"
+    },
+    {
+      "comment_id": "5882901765",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5882901765",
+      "date": "2026-09-29T03:11:19Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5884076766",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5884076766",
+      "date": "2026-09-29T05:11:23Z",
+      "author": "robertolocatelli81-dev",
+      "class": "B",
+      "reason": "names only a pull request, no commit, tag or version (part 4); it was a row in v0 and returns when the runner names one"
+    },
+    {
+      "comment_id": "5890594710",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5890594710",
+      "date": "2026-09-29T12:46:30Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "suite owner acknowledges babyblueviper1's 40/44 run; third party summary"
+    },
+    {
+      "comment_id": "5893359872",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5893359872",
+      "date": "2026-09-29T15:29:48Z",
+      "author": "wowlegend",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5899485577",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5899485577",
+      "date": "2026-09-29T21:39:25Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5900584287",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5900584287",
+      "date": "2026-09-29T22:52:05Z",
+      "author": "Tetsurohhori",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5901082971",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5901082971",
+      "date": "2026-09-29T23:34:01Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5901161665",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5901161665",
+      "date": "2026-09-29T23:41:32Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "names only a pull request, no commit, tag or version (part 4); it was a row in v0 and returns when the runner names one"
+    },
+    {
+      "comment_id": "5922741187",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5922741187",
+      "date": "2026-10-01T01:15:50Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "announcement of a draft that records other people's runs; third party summary"
+    },
+    {
+      "comment_id": "5923240983",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5923240983",
+      "date": "2026-10-01T02:02:42Z",
+      "author": "RayR-audit",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5930395212",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5930395212",
+      "date": "2026-10-01T11:29:13Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "reads a filed draft; no run"
+    },
+    {
+      "comment_id": "5940326563",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5940326563",
+      "date": "2026-10-01T20:53:15Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5976209493",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5976209493",
+      "date": "2026-10-04T03:36:06Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "acknowledges babyblueviper1's 47/47 rerun; third party summary"
+    },
+    {
+      "comment_id": "5982747642",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5982747642",
+      "date": "2026-10-04T17:49:49Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5983753539",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5983753539",
+      "date": "2026-10-04T19:49:35Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5983983078",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5983983078",
+      "date": "2026-10-04T20:17:06Z",
+      "author": "nonlinearity",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5986215440",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5986215440",
+      "date": "2026-10-05T00:46:57Z",
+      "author": "nonlinearity",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "5987022573",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5987022573",
+      "date": "2026-10-05T02:22:44Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "acknowledges Tetsurohhori's reruns; third party summary"
+    },
+    {
+      "comment_id": "5996867211",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5996867211",
+      "date": "2026-10-05T14:47:00Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6004663749",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6004663749",
+      "date": "2026-10-05T22:42:13Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6012247816",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6012247816",
+      "date": "2026-10-06T08:17:24Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6012565867",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6012565867",
+      "date": "2026-10-06T08:38:04Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6013032718",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6013032718",
+      "date": "2026-10-06T09:07:43Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6016022254",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6016022254",
+      "date": "2026-10-06T12:15:57Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6016872855",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6016872855",
+      "date": "2026-10-06T13:03:33Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "records other people's runs in a README; third party summary"
+    },
+    {
+      "comment_id": "6018007147",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6018007147",
+      "date": "2026-10-06T14:05:16Z",
+      "author": "nonlinearity",
+      "class": "C",
+      "reason": "discussion; cites babyblueviper1's 25/25; third party summary"
+    },
+    {
+      "comment_id": "6020395829",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6020395829",
+      "date": "2026-10-06T16:09:06Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6022315103",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6022315103",
+      "date": "2026-10-06T18:00:24Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6024083056",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6024083056",
+      "date": "2026-10-06T19:40:41Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "acknowledges robertolocatelli81-dev's 47/47; third party summary"
+    },
+    {
+      "comment_id": "6024104057",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6024104057",
+      "date": "2026-10-06T19:41:59Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6025142483",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6025142483",
+      "date": "2026-10-06T20:46:45Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "own unit tests after a fix, 35/35 at c64b41d; a unit-test count of the runner's own code, not a vector set"
+    },
+    {
+      "comment_id": "6025440780",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6025440780",
+      "date": "2026-10-06T21:05:43Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6025484424",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6025484424",
+      "date": "2026-10-06T21:08:30Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6027722937",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6027722937",
+      "date": "2026-10-06T23:56:20Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6030823657",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6030823657",
+      "date": "2026-10-07T04:18:09Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6039179117",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6039179117",
+      "date": "2026-10-07T13:39:22Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6039263779",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6039263779",
+      "date": "2026-10-07T13:43:51Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6041133434",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6041133434",
+      "date": "2026-10-07T15:30:10Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6051110438",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6051110438",
+      "date": "2026-10-08T02:45:01Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6060232003",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6060232003",
+      "date": "2026-10-08T12:49:38Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "merge note recording other people's 8/8; third party summary"
+    },
+    {
+      "comment_id": "6105811577",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6105811577",
+      "date": "2026-10-11T05:24:58Z",
+      "author": "actaseal",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6113504721",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6113504721",
+      "date": "2026-10-11T20:39:08Z",
+      "author": "actaseal",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6115826942",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6115826942",
+      "date": "2026-10-12T00:53:30Z",
+      "author": "actaseal",
+      "class": "B",
+      "reason": "own run 27/27 after adding two vectors, but no commit, tag or version is named, only a pull request number"
+    },
+    {
+      "comment_id": "6122431228",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6122431228",
+      "date": "2026-10-12T10:29:08Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "a proposal for README sentences; 27 of 112 counts probe inputs, not a suite run"
+    },
+    {
+      "comment_id": "6122568217",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6122568217",
+      "date": "2026-10-12T10:36:51Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6122639002",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6122639002",
+      "date": "2026-10-12T10:41:09Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6123500484",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6123500484",
+      "date": "2026-10-12T11:38:12Z",
+      "author": "robertolocatelli81-dev",
+      "class": "B",
+      "reason": "a recount of a published corpus (76/76, 38/38 at c72b620), not a run of a test suite; the author himself put it apart"
+    },
+    {
+      "comment_id": "6126667021",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126667021",
+      "date": "2026-10-12T14:50:27Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6130213815",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6130213815",
+      "date": "2026-10-12T18:29:44Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "thanks and a design preference; cites a 46/46 reported by someone else"
+    },
+    {
+      "comment_id": "6130634704",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6130634704",
+      "date": "2026-10-12T18:55:50Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "README table update; cites results of others"
+    },
+    {
+      "comment_id": "6138751809",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6138751809",
+      "date": "2026-10-13T05:13:27Z",
+      "author": "StillOSdev",
+      "class": "B",
+      "reason": "own 46/46 run without a pin; the only pin (v0.5.6) belongs to a figure reported in another repository"
+    },
+    {
+      "comment_id": "6146209141",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6146209141",
+      "date": "2026-10-13T13:05:10Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6148332958",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6148332958",
+      "date": "2026-10-13T14:51:39Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "a mutation figure (48/50 with one check removed) in a change note, not a run of the suite as published"
+    },
+    {
+      "comment_id": "6161895777",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6161895777",
+      "date": "2026-10-14T05:52:53Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "acknowledges robertolocatelli81-dev's 49/50; third party summary"
+    },
+    {
+      "comment_id": "6204206012",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6204206012",
+      "date": "2026-10-15T23:11:57Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "records Tetsurohhori's v3 row in a README; third party summary"
+    },
+    {
+      "comment_id": "6235392799",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6235392799",
+      "date": "2026-10-17T14:57:38Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6235590798",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6235590798",
+      "date": "2026-10-17T15:16:17Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6238076034",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6238076034",
+      "date": "2026-10-17T17:53:45Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6239358859",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6239358859",
+      "date": "2026-10-17T19:15:53Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6243738021",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6243738021",
+      "date": "2026-10-18T00:29:57Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner thanks babyblueviper1 for his 5/5; third party summary"
+    },
+    {
+      "comment_id": "6245985668",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6245985668",
+      "date": "2026-10-18T05:12:44Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6246983002",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6246983002",
+      "date": "2026-10-18T07:09:50Z",
+      "author": "Tetsurohhori",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6247444481",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6247444481",
+      "date": "2026-10-18T08:05:42Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "one vector (12b) agrees at 8ff69f4; no count of two or more; the runner said leaving it out is fine"
+    },
+    {
+      "comment_id": "6248826316",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6248826316",
+      "date": "2026-10-18T10:36:27Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6251239282",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6251239282",
+      "date": "2026-10-18T14:44:09Z",
+      "author": "maximusrufus",
+      "class": "B",
+      "reason": "suite owner: \"All 27 reproduce in our verifier\" at 42b4ed0; count written as \"all N\", not a/b"
+    },
+    {
+      "comment_id": "6251573298",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6251573298",
+      "date": "2026-10-18T15:17:28Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6252001854",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6252001854",
+      "date": "2026-10-18T15:59:48Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6252748811",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6252748811",
+      "date": "2026-10-18T17:12:32Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6253091930",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6253091930",
+      "date": "2026-10-18T17:45:22Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6253520547",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6253520547",
+      "date": "2026-10-18T18:27:04Z",
+      "author": "maximusrufus",
+      "class": "B",
+      "reason": "suite owner: \"agree on all 28 vectors\" at 270e9fe; count written as \"all N\", not a/b"
+    },
+    {
+      "comment_id": "6256411444",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6256411444",
+      "date": "2026-10-18T23:18:27Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6270421552",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6270421552",
+      "date": "2026-10-19T15:05:06Z",
+      "author": "maximusrufus",
+      "class": "B",
+      "reason": "suite owner ran another runner's verifier: \"agrees on all 30\" at 2d8fac7; count written as \"all N\", not a/b"
+    },
+    {
+      "comment_id": "6276446810",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6276446810",
+      "date": "2026-10-19T20:19:34Z",
+      "author": "edtool79-collab",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6287646588",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6287646588",
+      "date": "2026-10-20T09:16:31Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6288271303",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6288271303",
+      "date": "2026-10-20T09:53:10Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "\"All 69 existing vectors still agree\" at 3243d33; count written as \"all N\", not a/b"
+    },
+    {
+      "comment_id": "6294582057",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6294582057",
+      "date": "2026-10-20T15:30:52Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6295390438",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6295390438",
+      "date": "2026-10-20T16:08:01Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6313776392",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6313776392",
+      "date": "2026-10-21T10:29:41Z",
+      "author": "whawk46",
+      "class": "C",
+      "reason": "a line-by-line audit; 6/8 is not a run result"
+    },
+    {
+      "comment_id": "6316838063",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6316838063",
+      "date": "2026-10-21T13:07:45Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6319114209",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6319114209",
+      "date": "2026-10-21T14:57:08Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6320718286",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6320718286",
+      "date": "2026-10-21T16:14:22Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6321198568",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321198568",
+      "date": "2026-10-21T16:36:25Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6325234018",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6325234018",
+      "date": "2026-10-21T19:57:23Z",
+      "author": "src4511-ops",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6326460879",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6326460879",
+      "date": "2026-10-21T21:01:17Z",
+      "author": "nonlinearity",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6356031524",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6356031524",
+      "date": "2026-10-23T02:36:22Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6356031902",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6356031902",
+      "date": "2026-10-23T02:36:24Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6356032327",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6356032327",
+      "date": "2026-10-23T02:36:25Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6366344066",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6366344066",
+      "date": "2026-10-23T13:45:20Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner replies to Tetsurohhori's 57/57; third party summary"
+    },
+    {
+      "comment_id": "6376589331",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6376589331",
+      "date": "2026-10-23T23:12:32Z",
+      "author": "Tetsurohhori",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6378753252",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6378753252",
+      "date": "2026-10-24T02:28:15Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6385423213",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6385423213",
+      "date": "2026-10-24T14:30:47Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6392160572",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6392160572",
+      "date": "2026-10-25T01:52:59Z",
+      "author": "actaseal",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6427389051",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6427389051",
+      "date": "2026-10-26T21:09:39Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6436544631",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6436544631",
+      "date": "2026-10-27T07:49:20Z",
+      "author": "magentixai",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6446127424",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6446127424",
+      "date": "2026-10-27T15:29:48Z",
+      "author": "nonlinearity",
+      "class": "B",
+      "reason": "publishes a package whose recorded 127/127 run was made by a checker author inside the package, not by the commenter; pin is a tag"
+    },
+    {
+      "comment_id": "6456424622",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6456424622",
+      "date": "2026-10-27T23:47:14Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner lists Tetsurohhori's 87/87; third party summary"
+    },
+    {
+      "comment_id": "6460276466",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6460276466",
+      "date": "2026-10-28T03:57:30Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner lists babyblueviper1's 90/90; third party summary"
+    },
+    {
+      "comment_id": "6471341346",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6471341346",
+      "date": "2026-10-28T14:14:12Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner lists Tetsurohhori's 90/90; third party summary"
+    },
+    {
+      "comment_id": "6479574489",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6479574489",
+      "date": "2026-10-28T20:15:45Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner lists robertolocatelli81-dev's 90/90; third party summary"
+    },
+    {
+      "comment_id": "6499864995",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6499864995",
+      "date": "2026-10-29T14:46:18Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner lists actaseal's 90/90; third party summary"
+    },
+    {
+      "comment_id": "6513656090",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6513656090",
+      "date": "2026-10-30T02:43:03Z",
+      "author": "Pray4Love1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6528070823",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6528070823",
+      "date": "2026-10-30T16:39:09Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6533994136",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6533994136",
+      "date": "2026-10-30T21:37:55Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6534882630",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6534882630",
+      "date": "2026-10-30T22:31:33Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6542804524",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6542804524",
+      "date": "2026-10-31T11:30:42Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6544157292",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6544157292",
+      "date": "2026-10-31T13:44:13Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6581892118",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6581892118",
+      "date": "2026-11-02T16:06:10Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6582824063",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6582824063",
+      "date": "2026-11-02T16:47:44Z",
+      "author": "giskard09",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6583969552",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6583969552",
+      "date": "2026-11-02T17:38:54Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6585929233",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6585929233",
+      "date": "2026-11-02T19:07:03Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6621308754",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6621308754",
+      "date": "2026-11-04T02:57:56Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "suite owner lists ogasurfproject-jpg's 88/90; third party summary"
+    },
+    {
+      "comment_id": "6687104305",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6687104305",
+      "date": "2026-11-06T14:24:46Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6688544913",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6688544913",
+      "date": "2026-11-06T15:30:32Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "proposal to offer a suite; cites other implementations' results"
+    },
+    {
+      "comment_id": "6695172320",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6695172320",
+      "date": "2026-11-06T20:49:44Z",
+      "author": "maximusrufus",
+      "class": "B",
+      "reason": "suite owner: \"The reference verifier agrees with all 113\" at e404bc9; count written as \"all N\", not a/b"
+    },
+    {
+      "comment_id": "6695884111",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6695884111",
+      "date": "2026-11-06T21:19:36Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6712482059",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6712482059",
+      "date": "2026-11-07T20:15:27Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6745350461",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6745350461",
+      "date": "2026-11-09T16:28:48Z",
+      "author": "nonlinearity",
+      "class": "C",
+      "reason": "thanks maximusrufus for his 127/127; third party summary"
+    },
+    {
+      "comment_id": "6745360253",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6745360253",
+      "date": "2026-11-09T16:29:14Z",
+      "author": "nonlinearity",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6771090510",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6771090510",
+      "date": "2026-11-10T15:14:27Z",
+      "author": "RayR-audit",
+      "class": "C",
+      "reason": "a measurement of settlement logs (20,999 of 84,753), not a suite run"
+    },
+    {
+      "comment_id": "6771892453",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6771892453",
+      "date": "2026-11-10T15:46:13Z",
+      "author": "maximusrufus",
+      "class": "B",
+      "reason": "suite owner: reference verifier \"agrees with all 128\", profile 1.4.12; no commit pin and no a/b figure"
+    },
+    {
+      "comment_id": "6773980930",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6773980930",
+      "date": "2026-11-10T17:12:41Z",
+      "author": "babyblueviper1",
+      "class": "B",
+      "reason": "\"agrees with all 128 vectors\" at 5f7517a; count written as \"all N\", not a/b"
+    },
+    {
+      "comment_id": "6798531098",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6798531098",
+      "date": "2026-11-11T14:29:38Z",
+      "author": "XFuel-Lab",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "6887399456",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6887399456",
+      "date": "2026-11-15T01:36:54Z",
+      "author": "maximusrufus",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "7127890194",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7127890194",
+      "date": "2026-11-24T09:47:22Z",
+      "author": "astrogilda",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "7139575702",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7139575702",
+      "date": "2026-11-24T17:41:58Z",
+      "author": "Jsand-187",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "7152760620",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7152760620",
+      "date": "2026-11-25T04:20:55Z",
+      "author": "astrogilda",
+      "class": "C",
+      "reason": "thanks robertolocatelli81-dev for his 130 of 130; proposal"
+    },
+    {
+      "comment_id": "7383698023",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7383698023",
+      "date": "2026-12-03T15:46:02Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "7389798693",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7389798693",
+      "date": "2026-12-03T19:30:17Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "7391610136",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7391610136",
+      "date": "2026-12-03T20:40:25Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "reply to this index listing the runner's own earlier comments"
+    },
+    {
+      "comment_id": "7392206519",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7392206519",
+      "date": "2026-12-03T21:03:01Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "7395382361",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7395382361",
+      "date": "2026-12-03T23:18:43Z",
+      "author": "Tetsurohhori",
+      "class": "C",
+      "reason": "reply to this index listing the runner's own earlier comments"
+    },
+    {
+      "comment_id": "7398675937",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7398675937",
+      "date": "2026-12-04T02:11:33Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "no figure written a/b or a of b with both numbers at least 2"
+    },
+    {
+      "comment_id": "7404789344",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7404789344",
+      "date": "2026-12-04T07:32:27Z",
+      "author": "ogasurfproject-jpg",
+      "class": "C",
+      "reason": "reply to this index; restates figures of earlier comments"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "note": "fixture",
+  "comments": [
+    {
+      "comment_id": "1000000000",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000000",
+      "date": "2026-09-30T08:00:00Z",
+      "author": "someone-else",
+      "class": "C",
+      "reason": "thanks only, no run"
+    },
+    {
+      "comment_id": "1000000004",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000004",
+      "date": "2026-10-04T09:00:00Z",
+      "author": "suite-owner",
+      "class": "C",
+      "reason": "third party summary"
+    }
+  ]
+}

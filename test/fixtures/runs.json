@@ -1,0 +1,62 @@
+{
+  "source": {
+    "repository": "x402-foundation/tsc",
+    "issue": 4,
+    "fetched": "2026-12-04",
+    "comments_read": 5,
+    "newest_comment_id": "1000000004"
+  },
+  "rows": [
+    {
+      "comment_id": "1000000001",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000001",
+      "date": "2026-10-01T10:00:00Z",
+      "runner": "runner-one",
+      "addressed_to": "suite-owner",
+      "figures": [
+        "12/12"
+      ],
+      "pins": [
+        "abc1234"
+      ],
+      "body_sha256": "cfe9cd5b56d1dd112c876cc1b4a5e4f2ba5e1f0eb19559f948c7635e924614eb",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "1000000002",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000002",
+      "date": "2026-10-02T11:00:00Z",
+      "runner": "runner-two",
+      "addressed_to": "",
+      "figures": [
+        "40 of 44",
+        "44/44"
+      ],
+      "not_figures": [
+        "10/12"
+      ],
+      "pins": [
+        "def5678"
+      ],
+      "body_sha256": "363ceb3643fd22ff12b808c4993bc18c0b9a327276cf1e0ad1217d402bc575a6",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "1000000003",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000003",
+      "date": "2026-10-03T12:00:00Z",
+      "runner": "runner-one",
+      "addressed_to": "runner-two",
+      "figures": [
+        "7/7",
+        "12/12"
+      ],
+      "pins": [
+        "0a1b2c3d4e",
+        "abc1234"
+      ],
+      "body_sha256": "81e13e6cbd7f1c3304e53bd52ec4dea86921268c0cf3f9e41ac58b9aa66a7899",
+      "listed_since": "v1 (2026-12-04)"
+    }
+  ]
+}

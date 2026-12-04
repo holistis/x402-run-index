@@ -1,0 +1,1787 @@
+{
+  "source": {
+    "repository": "x402-foundation/tsc",
+    "issue": 4,
+    "fetched": "2026-12-04",
+    "comments_read": 301,
+    "newest_comment_id": "7404789344"
+  },
+  "rows": [
+    {
+      "comment_id": "5810541362",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5810541362",
+      "date": "2026-09-24T08:21:39Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "4/4"
+      ],
+      "pins": [
+        "43a6bfd",
+        "4a92a54",
+        "03b98ff6"
+      ],
+      "body_sha256": "fb236efb63eb6dfbb4aa2e607de6f1ec46eaf684a36349b3ef743a3f8784b8b2",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "5841204720",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5841204720",
+      "date": "2026-09-25T23:49:42Z",
+      "runner": "StillOSdev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "15/15"
+      ],
+      "pins": [
+        "0.1.1"
+      ],
+      "body_sha256": "d42ec185f7b779976912ce9ae5108039b503260dec55e0f55b58a1630ee315f9",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "5843190019",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5843190019",
+      "date": "2026-09-26T04:32:46Z",
+      "runner": "TKCollective",
+      "addressed_to": "stillmarcus24",
+      "figures": [
+        "15/15"
+      ],
+      "pins": [
+        "ac90da4"
+      ],
+      "body_sha256": "521bb998701a4e7caeb05baa9f146e9b91458359965451fc0dec1daa4e5291d3",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "5844019728",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5844019728",
+      "date": "2026-09-26T06:46:34Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "TKCollective",
+      "figures": [
+        "15/15"
+      ],
+      "pins": [
+        "edb864b",
+        "ac90da4"
+      ],
+      "body_sha256": "5c353c39d331d53f4a00e9b3a2ab7dc75a76616d9fb7fe74b37ab730ca200a69",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "5881946061",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5881946061",
+      "date": "2026-09-29T01:33:47Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "TKCollective",
+      "figures": [
+        "40/44",
+        "44/44"
+      ],
+      "pins": [
+        "057abd7",
+        "5a71863",
+        "c877213",
+        "3fc216e",
+        "6ac833ed",
+        "8e98c0e"
+      ],
+      "body_sha256": "a11e65784d80aa1b188bf4802e8c6c84fcbd88b46f3279c1b2a3cde092c17de5",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "5882009277",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5882009277",
+      "date": "2026-09-29T01:40:16Z",
+      "runner": "StillOSdev",
+      "addressed_to": "wowlegend",
+      "figures": [
+        "69 of 69",
+        "10 of 10",
+        "11 of 11",
+        "69/69",
+        "18 of 29",
+        "18 of 29",
+        "18 of 18",
+        "64/69"
+      ],
+      "pins": [
+        "0eda303",
+        "e4ae815"
+      ],
+      "body_sha256": "576da5ba8a812f5dc9abf314d0ea75c0fdfac5fa351d11c61df15607d5aaad1e",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "5965443918",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5965443918",
+      "date": "2026-10-03T04:17:00Z",
+      "runner": "TKCollective",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "40/44",
+        "47/47"
+      ],
+      "pins": [
+        "0dffb77fa117099438d5ec15fbb48b2311792d26",
+        "8a7599f"
+      ],
+      "body_sha256": "76ce7cee5112c0518141470e981ae541117b139d0d75be4657eb1b5044be12ad",
+      "note": "The author says this is a run of the other side's unmodified code on a corpus the author wrote, not an independent result, and not recorded by the author as a cross-check. It is a row because the comment reports a run with a figure and a pin; this index judges nothing about independence.",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "5969811279",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5969811279",
+      "date": "2026-10-03T13:51:42Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "TKCollective",
+      "figures": [
+        "47/47",
+        "40/44",
+        "47/47"
+      ],
+      "pins": [
+        "8a7599f",
+        "23f1fec6",
+        "d6a7c3a5",
+        "0dffb77",
+        "3c5f4bf4",
+        "be2a291"
+      ],
+      "body_sha256": "452b40e474d056e975d8babe18cd1be2e0950ef0669b26c89c525489ab25abf2",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "5984471929",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929",
+      "date": "2026-10-04T21:16:56Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "nonlinearity",
+      "figures": [
+        "22/22"
+      ],
+      "pins": [
+        "816afa9",
+        "d23f5270"
+      ],
+      "body_sha256": "79929d90bf7c2a76e954e2b2cb15673c0896c9984020da3e2a18b0bd934b7c43",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "5985409120",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5985409120",
+      "date": "2026-10-04T23:03:53Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "22/22",
+        "22/22",
+        "22/22",
+        "22/22",
+        "47/47",
+        "40/44",
+        "47/47",
+        "40/44",
+        "47/47",
+        "40/44"
+      ],
+      "pins": [
+        "816afa9",
+        "d23f5270",
+        "8a7599f",
+        "0dffb77",
+        "23f1fec6",
+        "d6a7c3a5",
+        "3c5f4bf4"
+      ],
+      "body_sha256": "c67bb56549024ec917d2dd15f2ca255925d683cc419ea9b0df756bcac5278e26",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "5986313120",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5986313120",
+      "date": "2026-10-05T00:58:51Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "nonlinearity",
+      "figures": [
+        "25/25"
+      ],
+      "pins": [
+        "646588c",
+        "c7f5513a",
+        "816afa9"
+      ],
+      "body_sha256": "d2dc459fa6fb2804b61b37646b44ba17f9108926b0597dc55b9a9fa1cc262a85",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "5995291752",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-5995291752",
+      "date": "2026-10-05T13:19:54Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "25/25",
+        "25/25",
+        "25/25",
+        "25/25"
+      ],
+      "pins": [
+        "646588c",
+        "c7f5513a",
+        "816afa9"
+      ],
+      "body_sha256": "ce0744066334a61438fe496f1584426a53247f751a44a90c405dec6ed3d79576",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6015635502",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6015635502",
+      "date": "2026-10-06T11:51:34Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "",
+      "figures": [
+        "11/11",
+        "6/6",
+        "37/37",
+        "50 of 57",
+        "37/37"
+      ],
+      "pins": [
+        "964e2c1",
+        "da788992",
+        "15b452a9",
+        "2748eb37",
+        "0987fcd9",
+        "cb0ec5b"
+      ],
+      "body_sha256": "6bd53c61eff0f4e45ef00f73a1b79e8fec26328003b5f9604bce088d63d7c4cd",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6018192818",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6018192818",
+      "date": "2026-10-06T14:14:28Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "robertolocatelli81-dev",
+      "figures": [
+        "15/15"
+      ],
+      "pins": [
+        "0c23d88",
+        "e822aa85"
+      ],
+      "body_sha256": "48d9506159b0bf004c1a3d0061d2ee91db13a357653a635fb92f0e1e16ffe2af",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6021997316",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6021997316",
+      "date": "2026-10-06T17:42:28Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "15/15",
+        "15/15",
+        "36/37"
+      ],
+      "pins": [
+        "0c23d88",
+        "e822aa85",
+        "cb0ec5b",
+        "10b2d06b"
+      ],
+      "body_sha256": "ef2271c264eddfac9e4e4b02ba22b6752057403f176d3ca1533b2c213989a75b",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6022787726",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6022787726",
+      "date": "2026-10-06T18:26:40Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "robertolocatelli81-dev",
+      "figures": [
+        "17/17",
+        "12/12",
+        "7/7"
+      ],
+      "pins": [
+        "d4aedb3",
+        "10b2d06b"
+      ],
+      "body_sha256": "dbffd5c8e8101281a347462d41cb4c8e5b2cac84fb38125d609badf6c9362ae4",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6023182449",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023182449",
+      "date": "2026-10-06T18:49:45Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "robertolocatelli81-dev",
+      "figures": [
+        "18/18"
+      ],
+      "pins": [
+        "ea5e9a3",
+        "ea5e9a3bc99605f131c404f367c5c8f253a22156"
+      ],
+      "body_sha256": "baa22ec5da15f66629d49c28ab54020f45966a19f877b1f8fcdc015a31cad287",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6023275339",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023275339",
+      "date": "2026-10-06T18:55:12Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "",
+      "figures": [
+        "47/47",
+        "47/47",
+        "44/47",
+        "38/47",
+        "40/44"
+      ],
+      "pins": [
+        "3c5f4bf4",
+        "1d142b3e",
+        "ad5d7007",
+        "057abd7",
+        "8a7599f",
+        "edb864b",
+        "be2a291",
+        "2bdc3ae"
+      ],
+      "body_sha256": "87e19d5c6c9c3068c59143049605dea8ae3b6052bc386377ef25809dacfc0278",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6023397615",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023397615",
+      "date": "2026-10-06T19:01:51Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "17/17",
+        "17/17",
+        "18/18",
+        "18/18",
+        "37/37"
+      ],
+      "pins": [
+        "d4aedb3",
+        "0c23d88",
+        "10b2d06b",
+        "ea5e9a3"
+      ],
+      "body_sha256": "5bc31c2afeb1bb7fa100c32c981b02bfd4d4fac06071e5ad5f47e722698acc06",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6031574405",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6031574405",
+      "date": "2026-10-07T05:25:01Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "TKCollective",
+      "figures": [
+        "6/6",
+        "6/6"
+      ],
+      "pins": [
+        "0dffb77",
+        "c554e4e",
+        "43c3c928",
+        "2bdc3ae",
+        "c64b41d"
+      ],
+      "body_sha256": "bf953e6bdc6a81b7e3e7bcef59416e26d382b8205300e79bb18d77527ea8a9ad",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6034322483",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6034322483",
+      "date": "2026-10-07T08:44:40Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "robertolocatelli81-dev",
+      "figures": [
+        "6/6",
+        "47/47"
+      ],
+      "pins": [
+        "c554e4e",
+        "43c3c928",
+        "bcf6592",
+        "0dffb77"
+      ],
+      "body_sha256": "53be3ce73b8a5ac298e76770073048adf15a8b4f7965b6722fc509737a1df3c5",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6036265979",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6036265979",
+      "date": "2026-10-07T10:44:28Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "8/8",
+        "8/8",
+        "6/8"
+      ],
+      "pins": [
+        "250c19d",
+        "bcf6592",
+        "5c72428",
+        "0dffb77"
+      ],
+      "body_sha256": "7b2950a6a1e8f8cef31e3b41678e66688886964dbe1c717f5ddb20429e31d24b",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6038753338",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6038753338",
+      "date": "2026-10-07T13:16:22Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "TKCollective",
+      "figures": [
+        "8/8",
+        "8/8",
+        "8/8",
+        "8/8",
+        "6/8"
+      ],
+      "pins": [
+        "250c19d",
+        "d33638d9",
+        "5addd30c",
+        "bcf6592",
+        "598e4293",
+        "5c72428"
+      ],
+      "body_sha256": "0cf20ed27a242dd6b05a6497291aed1c0e5ec707a13fd7372c0a9232c32a6653",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6113338510",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6113338510",
+      "date": "2026-10-11T20:22:03Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "actaseal",
+      "figures": [
+        "22/25",
+        "25/25"
+      ],
+      "pins": [
+        "646588c",
+        "5a4ea06"
+      ],
+      "body_sha256": "eb7855f21bb3784a330dde62b75f9560f1c791b67c490a3f9c781a0914333e1c",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6113531402",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6113531402",
+      "date": "2026-10-11T20:42:01Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "actaseal",
+      "figures": [
+        "22/25"
+      ],
+      "pins": [
+        "88aa88e",
+        "b06ca87",
+        "646588c"
+      ],
+      "body_sha256": "fb14fbea3436ef41fc23716f96637a464e36cd8be38980914ee87cf35e07852e",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6115924633",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6115924633",
+      "date": "2026-10-12T01:04:28Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "actaseal",
+      "figures": [
+        "27/27",
+        "27/27"
+      ],
+      "pins": [
+        "d750291"
+      ],
+      "body_sha256": "3b90c26810dd05c64ae778b55e2bdfeb5449084d5a372ff01e420190e2e7afc8",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6117080837",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6117080837",
+      "date": "2026-10-12T03:14:07Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "27/27",
+        "27/27",
+        "27/27",
+        "7/7",
+        "6/6",
+        "25/25",
+        "3/27",
+        "24/27",
+        "26/27",
+        "27/27",
+        "23/27",
+        "22/25",
+        "27/27",
+        "23/27"
+      ],
+      "pins": [
+        "d750291",
+        "fd88fbb",
+        "646588c",
+        "5a4ea06",
+        "a747e46",
+        "4d01f3e7",
+        "fd88fbb3fc369b656bf9eb237131885b3e27ef5d"
+      ],
+      "body_sha256": "f40ba47e305ebdf9df5dbd0d8503688121cee69b69dd29f99f4a4268d9d2b887",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6117148383",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6117148383",
+      "date": "2026-10-12T03:21:39Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "robertolocatelli81-dev",
+      "figures": [
+        "27/27",
+        "25/25",
+        "3/27",
+        "23/27"
+      ],
+      "pins": [
+        "e2d896b",
+        "fd88fbb",
+        "d750291",
+        "646588c"
+      ],
+      "body_sha256": "a5e6dfe20d8b12c0cabc7ba1d3e2df52a6f8faee1f756fcdc6f5fa66a68eea4f",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6126498724",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126498724",
+      "date": "2026-10-12T14:40:19Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "27/27",
+        "27 / 27",
+        "27/27"
+      ],
+      "not_figures": [
+        "10/12",
+        "10/12"
+      ],
+      "pins": [
+        "d750291",
+        "4d01f3e7",
+        "90b5032",
+        "bc9f621",
+        "0496d58"
+      ],
+      "body_sha256": "8d0b6f85a748d12104c47a0f5f549c251de8f3ef1a9999d9caf5d5e87dd3830e",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6129835954",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6129835954",
+      "date": "2026-10-12T18:05:34Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "Tetsurohhori",
+      "figures": [
+        "33/33",
+        "27/27"
+      ],
+      "pins": [
+        "46d2dbd",
+        "bc9f621",
+        "d750291"
+      ],
+      "body_sha256": "fbc7e75ecde315885280680b7aee3fcdee364b8dff2ca2e28bd66c58e83f944f",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6134569800",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6134569800",
+      "date": "2026-10-12T23:27:04Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "34 / 46",
+        "46 / 46",
+        "46/46"
+      ],
+      "pins": [
+        "37fdb85",
+        "90b5032",
+        "36b9c65"
+      ],
+      "body_sha256": "7ca9cde74141ed9c0267857e5c025d1ce823ccbfeb428a3a7b0db4e0e883f991",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6135077808",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6135077808",
+      "date": "2026-10-13T00:11:34Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "44/46",
+        "45/46",
+        "23/23",
+        "45/46"
+      ],
+      "pins": [
+        "acfad3d",
+        "acfad3dd214cbdfa34f3f5c619afb2783c2b8854",
+        "0abf726",
+        "536681b",
+        "0496d58"
+      ],
+      "body_sha256": "9715f022f0e6e499ba5b10e7eed4ea4e4455186f8f2c814ec86774730f3082e4",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6135161184",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6135161184",
+      "date": "2026-10-13T00:18:57Z",
+      "runner": "actaseal",
+      "addressed_to": "robertolocatelli81-dev",
+      "figures": [
+        "46/46"
+      ],
+      "pins": [
+        "41d9071",
+        "41d9071b394a7c91369e0883f11d05664f2e8ae2",
+        "37fdb85",
+        "464ee793",
+        "b06ca87"
+      ],
+      "body_sha256": "f78d4397e6253fa7d78b653af34cf13b40f41895a6c93dfb095da3e0d6da12c3",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6138162676",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6138162676",
+      "date": "2026-10-13T04:21:18Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "Tetsurohhori",
+      "figures": [
+        "46/46",
+        "46/46",
+        "34/46",
+        "45/46",
+        "45/46",
+        "46/46",
+        "46/46"
+      ],
+      "pins": [
+        "1a06393",
+        "37fdb85",
+        "464ee793",
+        "536681b",
+        "36b9c65",
+        "acfad3d",
+        "41d9071"
+      ],
+      "body_sha256": "64489059d606892fde143ee49eb1f896673bc3426e0cd5a60d4e19ae32d484c8",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6139080249",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6139080249",
+      "date": "2026-10-13T05:41:12Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "stillmarcus24",
+      "figures": [
+        "47/47"
+      ],
+      "pins": [
+        "6eaf50c",
+        "62d61c8",
+        "b18a864"
+      ],
+      "body_sha256": "009417fd618bfc151e37ed9d8087c6e82a8a47a03fcc369aa69da36035d41048",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6161579639",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6161579639",
+      "date": "2026-10-14T05:26:38Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "47/50",
+        "49/50"
+      ],
+      "pins": [
+        "b37e471",
+        "b37e47119bfd0dc045321ee05ac9c750e2f36198",
+        "9d4cf2c",
+        "acfad3d",
+        "6a137d0"
+      ],
+      "body_sha256": "d7f1a21e3378c18eec33b49414c3ffc7f4f24a9942c3e791955556fa186b9624",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6184705521",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6184705521",
+      "date": "2026-10-15T04:53:06Z",
+      "runner": "TKCollective",
+      "addressed_to": "",
+      "figures": [
+        "48/50",
+        "50/50"
+      ],
+      "pins": [
+        "5abe7a6",
+        "9d4cf2c"
+      ],
+      "body_sha256": "b572941f8542aae8bd07716e13780177a5e90d901c3b194a4a144c1d90c7bd8e",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6188318669",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6188318669",
+      "date": "2026-10-15T08:55:15Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "TKCollective",
+      "figures": [
+        "50/50"
+      ],
+      "pins": [
+        "6e487f0"
+      ],
+      "body_sha256": "6c8f0105977471d199a78d9671ee54790002642050a9831b6eafa34137399123",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6204152019",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6204152019",
+      "date": "2026-10-15T23:07:51Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "48 / 50",
+        "50 / 50",
+        "46 / 46",
+        "50/50"
+      ],
+      "pins": [
+        "9d4cf2c",
+        "6e487f0",
+        "36b9c65",
+        "37fdb85",
+        "5abe7a6",
+        "f3e1753"
+      ],
+      "body_sha256": "87a734811745a8cebb2cc996f29af8b9b1f0adb9e75598d575a6d34f85d5d9da",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6208364268",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6208364268",
+      "date": "2026-10-16T04:53:06Z",
+      "runner": "actaseal",
+      "addressed_to": "",
+      "figures": [
+        "50/50",
+        "47/50",
+        "46/46"
+      ],
+      "pins": [
+        "2c0fd1f",
+        "6e487f0",
+        "bc0fd4f5",
+        "41d9071",
+        "37fdb85"
+      ],
+      "body_sha256": "864fb96d7bbaf48e7e15e3fe15631ed9c4d7d1807fe9c110d9ba4cb8f7393bd2",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6208498404",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6208498404",
+      "date": "2026-10-16T05:04:46Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "actaseal",
+      "figures": [
+        "50/50",
+        "47/50",
+        "46/46",
+        "50/50"
+      ],
+      "pins": [
+        "ee668c8",
+        "2c0fd1f",
+        "41d9071",
+        "37fdb85",
+        "bc0fd4f5"
+      ],
+      "body_sha256": "d51eda5feb886b162e6d6b5777e5d7de669ede18539b47634f6421fdf1633ef8",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6239932667",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6239932667",
+      "date": "2026-10-17T19:49:42Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "5/5"
+      ],
+      "pins": [
+        "d78865c",
+        "6710a3a",
+        "1f8dced"
+      ],
+      "body_sha256": "741974d0a0894d42ed23791ff7b894a98a7410f20fc33508b8fad34e8f1d8314",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6243754562",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6243754562",
+      "date": "2026-10-18T00:31:51Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "11/11"
+      ],
+      "pins": [
+        "5d27574"
+      ],
+      "body_sha256": "78e624a8257ff01b4b60371db62936fad3bb16f6ef06e64d30360c5fbac6132d",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6244943187",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6244943187",
+      "date": "2026-10-18T02:56:23Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "11/11",
+        "11 of 22",
+        "11/11",
+        "11/11",
+        "21 of 22"
+      ],
+      "pins": [
+        "f7d8984",
+        "4f6cf49"
+      ],
+      "body_sha256": "3f1001e725accb1df3230a31414ed82a3e303d2ca520a5df08b1845c533b41ac",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6245277513",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6245277513",
+      "date": "2026-10-18T03:39:37Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "Tetsurohhori",
+      "figures": [
+        "11/11",
+        "9/10",
+        "22/22"
+      ],
+      "pins": [
+        "4f6cf49",
+        "f7d8984",
+        "431525f"
+      ],
+      "body_sha256": "4b88e922cab179b86f808c31067e8e270dbb7c9e9839d814c04347e0c1a964cc",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6248668457",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6248668457",
+      "date": "2026-10-18T10:17:51Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "25 of 26",
+        "225/227",
+        "26/26"
+      ],
+      "pins": [
+        "f7d8984",
+        "2c955b1",
+        "8ff69f4"
+      ],
+      "body_sha256": "7bc77c784a513ca4ac2fab41460816ea2ab32ca1ebccc7dd1fffcb59f60dec8b",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6253166277",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6253166277",
+      "date": "2026-10-18T17:52:43Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "28/28",
+        "245/245"
+      ],
+      "pins": [
+        "42b4ed0",
+        "bad1c00"
+      ],
+      "body_sha256": "d047fafa8e198449af02d8fc78745444a80650b1200dcd017b7067dcc811ec3f",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6256653354",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6256653354",
+      "date": "2026-10-18T23:45:11Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "",
+      "figures": [
+        "25/28",
+        "28/28",
+        "28/28"
+      ],
+      "pins": [
+        "270e9fe",
+        "fc810af"
+      ],
+      "body_sha256": "d2739aba2a6a377b4c02b6442e9655e88e0aff5e0fd3c302b2d7e36deba3f691",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6256874938",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6256874938",
+      "date": "2026-10-19T00:09:11Z",
+      "runner": "maximusrufus",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "28/28",
+        "25/28"
+      ],
+      "pins": [
+        "270e9fe",
+        "fc810af",
+        "2eb9847"
+      ],
+      "body_sha256": "1a4f46422ac1c1b97909bf2f05b489eb18c8a539f0f311e8fdbe8e07b42a6b0a",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6268697252",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6268697252",
+      "date": "2026-10-19T13:44:22Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "24/28",
+        "28/28"
+      ],
+      "pins": [
+        "270e9fe",
+        "e691785"
+      ],
+      "body_sha256": "52efca0c117744767234f829714c02eefc5285b6a998a0a062879e11be6fb3a9",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6272478702",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6272478702",
+      "date": "2026-10-19T16:52:21Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "",
+      "figures": [
+        "29/30",
+        "30/30"
+      ],
+      "pins": [
+        "2d8fac7",
+        "d59c551",
+        "270e9fe"
+      ],
+      "body_sha256": "aff75b02edd99ee93b5b63498c74473e29a38bc0ccfec015584a0fa007178882",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6273776268",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6273776268",
+      "date": "2026-10-19T18:00:02Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "263/263"
+      ],
+      "pins": [
+        "bad1c00",
+        "2d8fac7",
+        "42b4ed0"
+      ],
+      "body_sha256": "fd9d1b59a7a0732276bb1d83053545f1b99e0dc676e812bae918fc98705609df",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6303226273",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6303226273",
+      "date": "2026-10-20T22:30:33Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "36/36",
+        "36/36",
+        "12/12"
+      ],
+      "pins": [
+        "eb0f30b",
+        "2c1979a"
+      ],
+      "body_sha256": "1aa302d124eee27d472a0e0c476fa11a1ac9b66bcf17a0ddc692a919ee448bbe",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6309030276",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6309030276",
+      "date": "2026-10-21T05:46:09Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "36/36",
+        "332/332"
+      ],
+      "pins": [
+        "4184a47",
+        "eb0f30b"
+      ],
+      "body_sha256": "19ef9c37b1c9b953af0673e87883cee5ee443f9b20a9b2c339a81aebf372c941",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6321173684",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321173684",
+      "date": "2026-10-21T16:35:21Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "46/46",
+        "77/77"
+      ],
+      "pins": [
+        "4daf721",
+        "aaa17a7",
+        "aaa17a7153dd76cad2c4cb31cb11a96c342ac6c1"
+      ],
+      "body_sha256": "adafa2e83433e9794b32f8d3921f71f7975f10f02ba7a3037adc6c867e4a2a84",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6321519766",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321519766",
+      "date": "2026-10-21T16:50:49Z",
+      "runner": "maximusrufus",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "49/49"
+      ],
+      "pins": [
+        "d79a737"
+      ],
+      "body_sha256": "92bd92b99bebf14ec985ace8de864f16b08b05548266b5017b21d8c81b0940c1",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6322918063",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6322918063",
+      "date": "2026-10-21T18:00:14Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "47/47",
+        "441/441"
+      ],
+      "pins": [
+        "4daf721",
+        "06d3b94",
+        "f0d86f8",
+        "d79a737"
+      ],
+      "body_sha256": "f419e00df8e727938f204f8226490d01926c5eb163523f96a27e6a7b0b88c42a",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6327691458",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6327691458",
+      "date": "2026-10-21T22:12:28Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "49/49",
+        "44/49",
+        "48/49",
+        "49/49",
+        "36/36"
+      ],
+      "pins": [
+        "d79a737",
+        "eb0f30b",
+        "8c210d1"
+      ],
+      "body_sha256": "7519e17a9e0a1922b13e96a166f273d54f6397c301ffe93435b0e77f498d64fb",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6330875448",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6330875448",
+      "date": "2026-10-22T02:01:06Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "Tetsurohhori",
+      "figures": [
+        "48/48",
+        "441/441"
+      ],
+      "pins": [
+        "8c210d1",
+        "f0d86f8",
+        "56233ab"
+      ],
+      "body_sha256": "45a89ee042e27082a188ce6976764d18ed8ce2208d7adb9417228c0541b2ee54",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6345601340",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6345601340",
+      "date": "2026-10-22T16:17:26Z",
+      "runner": "maximusrufus",
+      "addressed_to": "Tetsurohhori",
+      "figures": [
+        "55/55"
+      ],
+      "pins": [
+        "6b2f730"
+      ],
+      "body_sha256": "a8ed1da5f7778bb027bb144b1b85e284bd2b7585c4b7d931c6724b456f75006c",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6352331928",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928",
+      "date": "2026-10-22T22:05:18Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "55/55",
+        "52/55",
+        "31/32"
+      ],
+      "pins": [
+        "6b2f730",
+        "bc5c21d"
+      ],
+      "body_sha256": "03eb4127ed9a6e9d340497b9baa70139c00be3e8dba4de233c06b255847e25c6",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6355207878",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6355207878",
+      "date": "2026-10-23T01:30:43Z",
+      "runner": "StillOSdev",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "55/55",
+        "7 of 11",
+        "48/50",
+        "11/11",
+        "10/11"
+      ],
+      "pins": [
+        "6b2f730",
+        "9d4cf2c"
+      ],
+      "body_sha256": "d47e79578de0f695d3f6fb35c7326858108e4fca7770fcc12459ff1217431e70",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6356269524",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6356269524",
+      "date": "2026-10-23T02:55:44Z",
+      "runner": "maximusrufus",
+      "addressed_to": "babyblueviper1",
+      "figures": [
+        "55/55",
+        "57/57"
+      ],
+      "pins": [
+        "bc5a138"
+      ],
+      "body_sha256": "eb15fd67eb6551334dad23a183dc70f378175ef248bdab78e5372acfe5d06cc6",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6365127487",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6365127487",
+      "date": "2026-10-23T12:42:20Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "57/57",
+        "49/49",
+        "36/36"
+      ],
+      "pins": [
+        "bc5a138",
+        "d79a737",
+        "eb0f30b",
+        "dda8b4f"
+      ],
+      "body_sha256": "b17bdebdf01daa97b3c09a095f960792e0d9e276bca67bb2fb6915471c4281de",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6379046767",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6379046767",
+      "date": "2026-10-24T03:00:39Z",
+      "runner": "actaseal",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "57/57",
+        "59/59"
+      ],
+      "pins": [
+        "bc5a138"
+      ],
+      "body_sha256": "06f1938672a5d702d1f69403987629f7ae87646b1dc5b9121d756e3562daf6ff",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6404475210",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6404475210",
+      "date": "2026-10-25T22:47:25Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "57/57",
+        "55/55"
+      ],
+      "pins": [
+        "bc5a138",
+        "c63208d"
+      ],
+      "body_sha256": "c8c9dfdc098b36201d6181c085a8baf9c66825741a664316a39fb2a0183a7e7d",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6449737803",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6449737803",
+      "date": "2026-10-27T18:01:40Z",
+      "runner": "maximusrufus",
+      "addressed_to": "actaseal",
+      "figures": [
+        "127/127"
+      ],
+      "pins": [
+        "faa1c694",
+        "23b5c21",
+        "97ac890",
+        "85a310d"
+      ],
+      "body_sha256": "b634a3925821a92b8914762c312e55ba9f63e0d21d16528a87074e7b3ae855dd",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6455792222",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6455792222",
+      "date": "2026-10-27T23:06:45Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "57/57",
+        "68/87",
+        "87/87",
+        "57/57",
+        "84/87"
+      ],
+      "pins": [
+        "85a310d",
+        "bc5a138",
+        "9cc7362"
+      ],
+      "body_sha256": "54f1b1715ee050e83138ae7bf23c6857c802de04959be5f481d0a9b573b6a191",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6459005403",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6459005403",
+      "date": "2026-10-28T02:28:42Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "68/90",
+        "90/90",
+        "57/57",
+        "55/55",
+        "46/46",
+        "30/30",
+        "28/28",
+        "11/11"
+      ],
+      "pins": [
+        "cb7e8f1",
+        "c63208d",
+        "c641310",
+        "c641310167bbcb7e64917f30137d48fd6c39ce1c"
+      ],
+      "body_sha256": "e7e121cfa397c4411ed3c02122e2f00ede53bf948e7115d6ea6f6ed63cced439",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6468881305",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6468881305",
+      "date": "2026-10-28T12:23:35Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "90/90"
+      ],
+      "pins": [
+        "cb7e8f1",
+        "85a310d",
+        "da96ae8"
+      ],
+      "body_sha256": "1bdd1524438d4de403762bc72f83feffc5052b17e1854d4dcb81430ce034e7ef",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6478986452",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6478986452",
+      "date": "2026-10-28T19:49:04Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "90/90",
+        "821/821",
+        "9/9",
+        "63/87"
+      ],
+      "pins": [
+        "c51ff40",
+        "cb7e8f1",
+        "bc5a138",
+        "48ab8c9",
+        "85a310d",
+        "06d3b94",
+        "e633e78"
+      ],
+      "body_sha256": "2e9b25efd98e689426f8e08bfbc9a0873c610563510fac5ac53eb59a4c7a6aad",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6489582400",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6489582400",
+      "date": "2026-10-29T06:24:00Z",
+      "runner": "actaseal",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "72/90",
+        "90/90"
+      ],
+      "pins": [
+        "cb7e8f1",
+        "bc5a138",
+        "d8242ac"
+      ],
+      "body_sha256": "210167819a5501dc9119e75de805e80d55e0e742b64bd6ecc4802f83b8d5ef8b",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6600345716",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6600345716",
+      "date": "2026-11-03T09:46:14Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "108/108",
+        "986/986",
+        "88/88",
+        "58/58",
+        "60/60",
+        "48/48",
+        "101/108",
+        "954/986",
+        "90/90",
+        "10/17",
+        "124/156",
+        "103/108"
+      ],
+      "pins": [
+        "349a041",
+        "349a041d015fb823ca9c1ccf6345446b6d0d351b",
+        "6bb7d0b",
+        "85a310d",
+        "bc5a138",
+        "48ab8c9",
+        "06d3b94",
+        "c51ff40"
+      ],
+      "body_sha256": "3966d97d4f054d3fe9db1b54c537e74f4ae921cbdabaff030ed4f3923ac25c93",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6618906442",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6618906442",
+      "date": "2026-11-04T00:16:18Z",
+      "runner": "ogasurfproject-jpg",
+      "addressed_to": "",
+      "figures": [
+        "127 of 127",
+        "89 of 89",
+        "88 of 90",
+        "90 of 90",
+        "88 of 90"
+      ],
+      "pins": [
+        "428fa21f",
+        "6bb7d0b9"
+      ],
+      "body_sha256": "527d19b1e10198f8b244a4dedfdc7fd652bf375b83ed4b03b48b81d0a0feb55e",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6646345722",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646345722",
+      "date": "2026-11-05T00:41:59Z",
+      "runner": "actaseal",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "106/109",
+        "109/109",
+        "90/90"
+      ],
+      "pins": [
+        "37adea2",
+        "1b81ec9",
+        "cb7e8f1"
+      ],
+      "body_sha256": "cfc67643548879c0e78de8ee339c25a2ccf4ce2b64d102cd824cc513428c805a",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6646485643",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646485643",
+      "date": "2026-11-05T00:50:50Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "103/109",
+        "109/109",
+        "90/90",
+        "57/57",
+        "55/55",
+        "46/46",
+        "30/30",
+        "28/28",
+        "11/11"
+      ],
+      "pins": [
+        "1b81ec9",
+        "c641310",
+        "c7cf193"
+      ],
+      "body_sha256": "00382d3d52374acc877e597316b693db8cc01b017f0851411a06d9fbf15810a2",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6646673603",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646673603",
+      "date": "2026-11-05T01:02:26Z",
+      "runner": "ogasurfproject-jpg",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "19 of 19",
+        "88 of 90",
+        "109 of 109",
+        "107/107"
+      ],
+      "pins": [
+        "1b81ec9",
+        "6bb7d0b"
+      ],
+      "body_sha256": "bc2049b1fd40064351a7da4fdcab8ad234aeb36dfe3b4910ca5d3f9ec600f536",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6684578096",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6684578096",
+      "date": "2026-11-06T12:15:04Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "112/112",
+        "1022/1022",
+        "110/110",
+        "108/108",
+        "88/88",
+        "58/58",
+        "60/60",
+        "48/48",
+        "109/112",
+        "995/1022",
+        "110/112",
+        "1004/1022",
+        "112/112"
+      ],
+      "pins": [
+        "c4b4bd4",
+        "20837ca",
+        "20837cab75642e679a5dab1995e0b09bc0ecf25c",
+        "1b81ec9",
+        "6bb7d0b",
+        "85a310d",
+        "bc5a138",
+        "48ab8c9",
+        "06d3b94",
+        "ce8de8c",
+        "ce8de8c7449244b48381ae6866f4ecb839d3740e"
+      ],
+      "body_sha256": "ddb096995410707c5bfd38432fe48d345f63e3ecc9c357640fb7e5e3fd1ef3ed",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6691305578",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6691305578",
+      "date": "2026-11-06T17:37:35Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "112/112",
+        "1022/1022"
+      ],
+      "pins": [
+        "20837ca",
+        "20837cab75642e679a5dab1995e0b09bc0ecf25c",
+        "066315f",
+        "0fed63f"
+      ],
+      "body_sha256": "2a128d7dde6eccb4ea9097f9b11e078843b16bc2b2cb7cc660861b857241870a",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6700674426",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6700674426",
+      "date": "2026-11-07T01:57:13Z",
+      "runner": "Tetsurohhori",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "90/90",
+        "108/115"
+      ],
+      "pins": [
+        "cb7e8f1",
+        "6f7a075",
+        "00edd7e"
+      ],
+      "body_sha256": "0fb9180c58eef751d19b8a71a3bc7a5148913f29870fbdae6d2d611607c3326d",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6709734788",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6709734788",
+      "date": "2026-11-07T16:20:45Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "119/119",
+        "1085/1085"
+      ],
+      "pins": [
+        "7d9f528",
+        "7d9f5288e830140e1ce7beb130ffdf3d260debbb",
+        "3e53aac"
+      ],
+      "body_sha256": "66594bdc052e075572abf7d365936dc91522c9bd325d5435702eeaf806be073d",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6763469305",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6763469305",
+      "date": "2026-11-10T09:10:47Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "127/127",
+        "1157/1157",
+        "127/127",
+        "1157/1157"
+      ],
+      "pins": [
+        "ba53b5d",
+        "ba53b5d126fa91e70cc85dbacf9b76ce5a23de8b",
+        "8ce7f42"
+      ],
+      "body_sha256": "a972a1985773327c77e42a0d5348221e004e4c91e0de016ae83d47a0a4296392",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6764598244",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6764598244",
+      "date": "2026-11-10T10:08:33Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "126/126"
+      ],
+      "pins": [
+        "ef7617e8",
+        "8f7bc22",
+        "8f7bc225a502adb700bd96b08d29a6e2397e77c2",
+        "ba53b5d",
+        "8ce7f42",
+        "8c100e6"
+      ],
+      "body_sha256": "8e9bec300dea5bd0381d402d0f1d2c73dc0bb7a81d3f7dbaa5c41622a0ebb434",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6765044198",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198",
+      "date": "2026-11-10T10:31:09Z",
+      "runner": "ogasurfproject-jpg",
+      "addressed_to": "nonlinearity",
+      "figures": [
+        "127 of 127"
+      ],
+      "pins": [
+        "428fa21f18244864d2c75d44a473883e355e11bf"
+      ],
+      "body_sha256": "767beb20390a24e9dc836131c1ac606e947c0596bc1b3a6b0a8ea3d45455d8cc",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6767950559",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6767950559",
+      "date": "2026-11-10T12:58:48Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "126/126"
+      ],
+      "pins": [
+        "8f7bc22",
+        "8c100e6",
+        "8ce7f42"
+      ],
+      "body_sha256": "2e3ffbc2dfeb270112b42e9942f5d6ff18ac6779e04d0ae4a73c5e4949a88d68",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "6779379335",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6779379335",
+      "date": "2026-11-10T21:11:47Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "129/129",
+        "1175/1175",
+        "127/129",
+        "127/127",
+        "129/129",
+        "1175/1175"
+      ],
+      "pins": [
+        "6df465c",
+        "6df465c4fca4889178a949f8194d340651a1f314",
+        "ba53b5d",
+        "5f7517a",
+        "8ce7f42"
+      ],
+      "body_sha256": "cd4162fdab3bd4c42763d8f11f8071a6b7203c72e2906f9b6bc559605ded95a3",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6781333569",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6781333569",
+      "date": "2026-11-10T22:43:20Z",
+      "runner": "nonlinearity",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "15 of 16",
+        "16 of 16",
+        "127 of 127",
+        "127 of 127"
+      ],
+      "pins": [
+        "8ce7f42",
+        "491bd6b9e858993aa4f7d58188d324a67eb77991"
+      ],
+      "body_sha256": "a5ce1ca89793c87b1eeab7c0a9bff41b621c1c47e6201310ac081e1cd63637db",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "6853868251",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6853868251",
+      "date": "2026-11-13T13:08:39Z",
+      "runner": "actaseal",
+      "addressed_to": "maximusrufus",
+      "figures": [
+        "117/130",
+        "130/130",
+        "128/128",
+        "109/109",
+        "90/90",
+        "130/130",
+        "130/130",
+        "117/130"
+      ],
+      "pins": [
+        "b56d959",
+        "37adea2",
+        "5f7517a",
+        "1b81ec9",
+        "cb7e8f1",
+        "2cc6462"
+      ],
+      "body_sha256": "95dd55827f46497c1c1fcaca0cd5f94e119b57a13c1aa29a27eb939b7bbff1a1",
+      "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "7147264618",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7147264618",
+      "date": "2026-11-24T23:19:13Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "astrogilda",
+      "figures": [
+        "130/130",
+        "130/130"
+      ],
+      "pins": [
+        "b56d959"
+      ],
+      "body_sha256": "7ac2948920cfdbec54a3abe0bd3c965ecd34ae6726601bb51bc4c5ae914dca35",
+      "listed_since": "v1 (2026-12-04)"
+    },
+    {
+      "comment_id": "7353166965",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965",
+      "date": "2026-12-02T17:18:27Z",
+      "runner": "babyblueviper1",
+      "addressed_to": "",
+      "figures": [
+        "127 of 127"
+      ],
+      "pins": [
+        "491bd6b9",
+        "8c20c905",
+        "faa1c694",
+        "23b5c21",
+        "c56f7c6"
+      ],
+      "body_sha256": "96c27cc6191c41df77f073059ad64d3c9d0018bd8fb1203a2115a5d933162b06",
+      "listed_since": "v0 (2026-12-03)"
+    }
+  ]
+}
