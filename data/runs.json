@@ -3,8 +3,8 @@
     "repository": "x402-foundation/tsc",
     "issue": 4,
     "fetched": "2026-12-04",
-    "comments_read": 301,
-    "newest_comment_id": "7404789344"
+    "comments_read": 309,
+    "newest_comment_id": "7414667510"
   },
   "rows": [
     {
@@ -1782,6 +1782,44 @@
       ],
       "body_sha256": "96c27cc6191c41df77f073059ad64d3c9d0018bd8fb1203a2115a5d933162b06",
       "listed_since": "v0 (2026-12-03)"
+    },
+    {
+      "comment_id": "7412391146",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7412391146",
+      "date": "2026-12-04T13:06:56Z",
+      "runner": "StillOSdev",
+      "addressed_to": "holistis",
+      "figures": [
+        "46/46",
+        "47/47",
+        "4/46",
+        "10/11"
+      ],
+      "pins": [
+        "1e6ec3dc50",
+        "536681b",
+        "9f97c49"
+      ],
+      "body_sha256": "0a504bb1640cddca995ada8e17562d52f5996469bd61fbc2c2dbe2f11f89d0ee",
+      "listed_since": "v1.1 (2026-12-04)"
+    },
+    {
+      "comment_id": "7414667510",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510",
+      "date": "2026-12-04T14:39:48Z",
+      "runner": "robertolocatelli81-dev",
+      "addressed_to": "holistis",
+      "figures": [
+        "69/69",
+        "40/40"
+      ],
+      "pins": [
+        "84c98ad",
+        "afbd40a"
+      ],
+      "body_sha256": "5887738797ac5bcc613ac829bffc22cb956573583494f77323a0f34e6c3e52b8",
+      "note": "The pin 84c98ad is the commit of this index that the runner checked. The runner own pin for the run is afbd40a.",
+      "listed_since": "v1.1 (2026-12-04)"
     }
   ]
 }
