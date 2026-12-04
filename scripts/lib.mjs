@@ -7,8 +7,8 @@ export const COMMENT_URL = (id) => `https://github.com/${REPO}/issues/${ISSUE}#i
 export const ISSUE_API_URL = `https://api.github.com/repos/${REPO}/issues/${ISSUE}`;
 
 // The versions of this index that a row can say it was first listed in.
-export const VERSIONS = ['v0 (2026-12-03)', 'v1 (2026-12-04)', 'v1.1 (2026-12-04)'];
-export const ROW_KEYS = ['comment_id', 'url', 'date', 'runner', 'addressed_to', 'figures', 'not_figures', 'pins', 'body_sha256', 'note', 'listed_since'];
+export const VERSIONS = ['v0 (2026-12-03)', 'v1 (2026-12-04)', 'v1.1 (2026-12-04)', 'v1.2 (2026-12-04)'];
+export const ROW_KEYS = ['comment_id', 'url', 'date', 'runner', 'addressed_to', 'figures', 'not_figures', 'pins', 'body_sha256', 'note', 'own_statement', 'listed_since'];
 export const CONSIDERED_KEYS = ['comment_id', 'url', 'date', 'author', 'class', 'reason'];
 
 export function sha256(text) {
@@ -17,6 +17,13 @@ export function sha256(text) {
 
 // A GitHub comment id is a plain number. Anything else is never put into an API path.
 export const isCommentId = (id) => /^\d{6,12}$/.test(String(id));
+
+// The comment id of a link that is exactly the canonical link to a comment of this issue, otherwise null.
+// No other host, scheme, repository or issue, and nothing before or after the link.
+export function commentIdFromUrl(url) {
+  const m = /#issuecomment-(\d{6,12})$/.exec(typeof url === 'string' ? url : '');
+  return m && url === COMMENT_URL(m[1]) ? m[1] : null;
+}
 
 // Remove link targets and RFC number lists ("RFC 3161 / 5652") before looking for figures.
 function cleanForFigures(body) {
@@ -106,6 +113,10 @@ export function checkData({ data, considered, readme, index, expectedIndex }) {
   if (rows.length === 0) errors.push('data.rows is empty');
   const seen = new Set();
   let prev = '';
+  // Who wrote each comment this index knows: the rows (runner) and the considered comments (author).
+  const knownAuthors = new Map();
+  for (const r of rows) if (r && typeof r === 'object') knownAuthors.set(String(r.comment_id), r.runner);
+  if (considered && Array.isArray(considered.comments)) for (const c of considered.comments) if (c && typeof c === 'object') knownAuthors.set(String(c.comment_id), c.author);
   for (const [i, r] of rows.entries()) {
     const where = `row ${i + 1} (${r && r.comment_id})`;
     if (!r || typeof r !== 'object') { errors.push(`${where}: not an object`); continue; }
@@ -132,6 +143,17 @@ export function checkData({ data, considered, readme, index, expectedIndex }) {
       for (const p of r.pins) if (!isHexPin(p) && !isVersionPin(p)) errors.push(`${where}: "${p}" is not a pin (7 to 40 hex characters with a letter and a digit, or a version number)`);
     }
     if (r.note !== undefined && (typeof r.note !== 'string' || r.note.length < 10 || r.note.length > 800)) errors.push(`${where}: note must be a text of 10 to 800 characters`);
+    if (r.own_statement !== undefined) {
+      // A link only: it must be the canonical link to a comment of this issue that this index lists and that the same runner wrote.
+      // What the statement says is not read and not checked.
+      const id = commentIdFromUrl(r.own_statement);
+      if (!id) errors.push(`${where}: own_statement is not a link to a comment of ${REPO} issue ${ISSUE}`);
+      else {
+        const author = knownAuthors.get(id);
+        if (author === undefined) errors.push(`${where}: own_statement points at comment ${id}, which this index has not classified (add it to data/considered.json first)`);
+        else if (author !== r.runner) errors.push(`${where}: own_statement points at comment ${id}, which is by ${author}, not by ${r.runner}`);
+      }
+    }
     if (!/^[0-9a-f]{64}$/.test(String(r.body_sha256))) errors.push(`${where}: body_sha256 is not a sha256`);
     if (!VERSIONS.includes(r.listed_since)) errors.push(`${where}: listed_since "${r.listed_since}" is not one of ${VERSIONS.join(', ')}`);
   }

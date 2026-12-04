@@ -17,11 +17,13 @@ Figures and pins are kept in data/runs.json. They are what the comment holds, no
 
 ## All rows
 
-| Date (UTC) | Runner | Addressed to | Comment | Note |
-|---|---|---|---|---|
-| 2026-10-01 | runner-one | suite-owner | [1000000001](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000001) |  |
-| 2026-10-02 | runner-two | - | [1000000002](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000002) |  |
-| 2026-10-03 | runner-one | runner-two | [1000000003](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000003) |  |
+The column Own statement links to the runner's own account of what they had opened before the run, where the runner gave one. We do not write it, repeat it or weigh it.
+
+| Date (UTC) | Runner | Addressed to | Comment | Own statement | Note |
+|---|---|---|---|---|---|
+| 2026-10-01 | runner-one | suite-owner | [1000000001](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000001) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000003) |  |
+| 2026-10-02 | runner-two | - | [1000000002](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000002) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000002) |  |
+| 2026-10-03 | runner-one | runner-two | [1000000003](https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000003) | - |  |
 
 ## Notes
 
