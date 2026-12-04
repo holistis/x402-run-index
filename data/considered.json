@@ -639,7 +639,7 @@
       "date": "2026-09-29T05:11:23Z",
       "author": "robertolocatelli81-dev",
       "class": "B",
-      "reason": "names only a pull request, no commit, tag or version (part 4); it was a row in v0 and returns when the runner names one"
+      "reason": "names only a pull request, no commit, tag or version (part 4); the runner gave the pin later, in comment 7414667510, which is a row"
     },
     {
       "comment_id": "5890594710",
@@ -1031,7 +1031,7 @@
       "date": "2026-10-13T05:13:27Z",
       "author": "StillOSdev",
       "class": "B",
-      "reason": "own 46/46 run without a pin; the only pin (v0.5.6) belongs to a figure reported in another repository"
+      "reason": "own 46/46 run without a pin in this comment; the runner gave the pin later, in comment 7412391146, which is a row"
     },
     {
       "comment_id": "6146209141",
@@ -1688,6 +1688,54 @@
       "author": "ogasurfproject-jpg",
       "class": "C",
       "reason": "reply to this index; restates figures of earlier comments"
+    },
+    {
+      "comment_id": "7411566775",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411566775",
+      "date": "2026-12-04T12:31:33Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "our own reply to the community announcing index v1; no run"
+    },
+    {
+      "comment_id": "7411722111",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411722111",
+      "date": "2026-12-04T12:38:31Z",
+      "author": "babyblueviper1",
+      "class": "C",
+      "reason": "reply to this index by babyblueviper1: checks the 31 rows and the optional field; no run"
+    },
+    {
+      "comment_id": "7411885596",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411885596",
+      "date": "2026-12-04T12:45:34Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "our own short reply to babyblueviper1 about the optional field; no run"
+    },
+    {
+      "comment_id": "7413483874",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413483874",
+      "date": "2026-12-04T13:51:55Z",
+      "author": "TKCollective",
+      "class": "C",
+      "reason": "reply to this index by TKCollective: confirms the three rows; no run"
+    },
+    {
+      "comment_id": "7413860204",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413860204",
+      "date": "2026-12-04T14:07:33Z",
+      "author": "StillOSdev",
+      "class": "B",
+      "reason": "repeats the figures of 7412391146 from a now public copy and corrects where to replay them; the run is in 7412391146"
+    },
+    {
+      "comment_id": "7413862432",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413862432",
+      "date": "2026-12-04T14:07:39Z",
+      "author": "StillOSdev",
+      "class": "C",
+      "reason": "a second reader of this index rule, not a run of a test suite; its counts are about this index"
     }
   ]
 }

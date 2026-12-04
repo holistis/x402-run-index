@@ -2,7 +2,7 @@
 
 An index of the conformance suite runs that people posted in [x402-foundation/tsc issue 4](https://github.com/x402-foundation/tsc/issues/4). Each row points at one comment. The comment is the source; this repository only says where to look.
 
-It lists 90 comments by 9 runners, posted from 2026-09-24 to 2026-12-02.
+It lists 92 comments by 9 runners, posted from 2026-09-24 to 2026-12-04.
 
 The table is in [INDEX.md](INDEX.md). The data is in [data/runs.json](data/runs.json). At the snapshot of 4 December 2026 (`source` in data/runs.json), every comment of the issue that is not a row is in [data/considered.json](data/considered.json), with a class and a one-line reason.
 
@@ -47,6 +47,13 @@ There is no result column on purpose: runs get re-scored as suites change, and t
 - The recorded figures and pins are what the comment holds, not scores. They include results that the runner quotes from others, controls, and other numbers written as a/b.
 - Runners often state limits of their own run in the comment, for example that they had read the other side's README first. Those statements stay in the comments. This index neither repeats nor weighs them, except where a row carries a note.
 
+## Checked by others
+
+- On 4 December 2026 StillOSdev wrote a second reader of the row rule from this README alone, without opening our scripts, and compared it with the data. On 305 comments it found that no row of the 90 in v1 fails parts 3 and 4, and that each of the 28 class C comments which pass the form carries a part 2 reason it agrees with. It also says that part 2, the reading by a person, is where a future disagreement will come from. Method and commands: [RUN-INDEX-COLD-READ.md](https://github.com/StillOSdev/tsc4-runs/blob/main/RUN-INDEX-COLD-READ.md).
+- Runners checked their own rows against their published comments and reported nothing missing or wrong: babyblueviper1 (31 rows, [comment](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411722111)), robertolocatelli81-dev (24 rows, [comment](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510)) and TKCollective (3 rows, [comment](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413483874)).
+
+These are checks of the index, not of any run. We still re-ran nothing.
+
 ## Checking it yourself
 
 Node 20 or later, no dependencies.
@@ -64,7 +71,7 @@ In CI the offline tests run on Node 20 and 24. The online check is a separate jo
 
 ## Adding, removing or correcting a row
 
-- A runner who has a missing run can post the link in issue 4 or open an issue here. The row is added if it meets the rule; if it does not, the reason is written in data/considered.json.
+- A runner who has a missing run can post the link in issue 4 or open an issue here. The row is added if it meets the rule; if it does not, the reason is written in data/considered.json. If the comment lacked a pin, the runner can post a new comment that names the run and its pin. That new comment becomes the row, and the old one stays in data/considered.json with that reason.
 - A runner can ask for their own rows to be removed or reworded, here or in issue 4. Such a request is followed.
 - Anyone who finds a wrong row can open an issue.
 
@@ -72,6 +79,7 @@ Corrections are made in public. The old text stays visible: in the git history, 
 
 ## Changelog
 
+- v1.1, 4 December 2026. Eight comments came in after the snapshot of v1, so the snapshot is now 309 comments. Two are rows: 7412391146 (StillOSdev, a replay at a pinned commit that gives the pin missing from comment 6138751809) and 7414667510 (robertolocatelli81-dev, a replay at tag v0.1.0 that gives the pin missing from comment 5884076766). The two earlier comments stay in data/considered.json with a changed reason, because the rule asks that the comment itself names the pin. One new comment is class B (7413860204, which repeats the figures of 7412391146 from a public copy) and five are class C.
 - v1, 4 December 2026. Read all 301 comments of the issue one by one, with the rule above written down first. Added the 7 rows that babyblueviper1 and Tetsurohhori pointed out and 32 more that meet the rule, 90 rows in all. Two v0 rows moved to class B because they name only a pull request (comments 5884076766 and 5901161665). One addressee corrected: comment 6449737803 was listed in v0 with no addressee; its first mention is actaseal. Old text: "2026-10-27 | maximusrufus | - | 6449737803". The v0 comment in issue 4 remains as it was posted.
 - v0, 3 December 2026. Posted as a comment in issue 4: 53 rows found by a script. The doubtful ones were read, and five that were thanks, a proposal or an audit were left out.
 
