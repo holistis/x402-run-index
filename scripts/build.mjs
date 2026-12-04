@@ -13,7 +13,8 @@ export function renderIndex(data) {
   const rowLines = rows.map((r) => {
     const to = r.addressed_to || '-';
     const note = r.note ? 'see note' : '';
-    return `| ${r.date.slice(0, 10)} | ${r.runner} | ${to} | [${r.comment_id}](${r.url}) | ${note} |`;
+    const own = r.own_statement ? `[link](${r.own_statement})` : '-';
+    return `| ${r.date.slice(0, 10)} | ${r.runner} | ${to} | [${r.comment_id}](${r.url}) | ${own} | ${note} |`;
   });
   const notes = rows.filter((r) => r.note).map((r) => `- ${r.comment_id}: ${r.note}`);
   return [
@@ -35,8 +36,10 @@ export function renderIndex(data) {
     '',
     '## All rows',
     '',
-    '| Date (UTC) | Runner | Addressed to | Comment | Note |',
-    '|---|---|---|---|---|',
+    'The column Own statement links to the runner\'s own account of what they had opened before the run, where the runner gave one. We do not write it, repeat it or weigh it.',
+    '',
+    '| Date (UTC) | Runner | Addressed to | Comment | Own statement | Note |',
+    '|---|---|---|---|---|---|',
     ...rowLines,
     '',
     '## Notes',

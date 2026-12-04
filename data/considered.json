@@ -1736,6 +1736,22 @@
       "author": "StillOSdev",
       "class": "C",
       "reason": "a second reader of this index rule, not a run of a test suite; its counts are about this index"
+    },
+    {
+      "comment_id": "7415408905",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7415408905",
+      "date": "2026-12-04T15:08:50Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "our own reply announcing index v1.1 and thanking the runners who checked their rows; no run"
+    },
+    {
+      "comment_id": "7417230174",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417230174",
+      "date": "2026-12-04T16:19:16Z",
+      "author": "ogasurfproject-jpg",
+      "class": "C",
+      "reason": "asks for the own_statement field on three rows and gives the three links; reports no new run"
     }
   ]
 }

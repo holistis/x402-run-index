@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { checkCoverage, checkData, checkRowAgainstComment, extractFigures, extractPins, firstMention, isCommentId, isFigure, countSentence } from '../scripts/lib.mjs';
+import { ROW_KEYS, VERSIONS, checkCoverage, checkData, checkRowAgainstComment, commentIdFromUrl, extractFigures, extractPins, firstMention, isCommentId, isFigure, countSentence } from '../scripts/lib.mjs';
 import { renderIndex, writeAtomically } from '../scripts/build.mjs';
 import { fetchComment, fetchIssueComments, loadRepo, verifyOnline } from '../scripts/verify.mjs';
 
@@ -145,6 +145,19 @@ const faults = [
   ['considered url truncated', (f) => { f.considered.comments[0].url = f.considered.comments[0].url.slice(0, -2); }, /considered 1000000000: url does not point at/],
   ['considered entry that is null', (f) => { f.considered.comments.push(null); }, /holds an entry that is not an object/],
   ['considered entry with an extra field', (f) => { f.considered.comments[0].verdict = 'run'; }, /unknown field "verdict"/],
+  // v1.2: the own_statement link must be the exact link to a comment of this issue that this index lists and the same runner wrote
+  ['own_statement that is text, not a link', (f) => { f.data.rows[0].own_statement = 'see my comment above'; }, /own_statement is not a link to a comment of x402-foundation\/tsc issue 4/],
+  ['own_statement on another issue', (f) => { f.data.rows[0].own_statement = f.data.rows[0].own_statement.replace('/issues/4#', '/issues/5#'); }, /own_statement is not a link/],
+  ['own_statement on another repository', (f) => { f.data.rows[0].own_statement = f.data.rows[0].own_statement.replace('x402-foundation/tsc', 'someone/else'); }, /own_statement is not a link/],
+  ['own_statement with http instead of https', (f) => { f.data.rows[0].own_statement = f.data.rows[0].own_statement.replace('https:', 'http:'); }, /own_statement is not a link/],
+  ['own_statement with a space after the link', (f) => { f.data.rows[0].own_statement += ' '; }, /own_statement is not a link/],
+  ['own_statement with an id that is too short', (f) => { f.data.rows[0].own_statement = f.data.rows[0].own_statement.replace('1000000003', '12345'); }, /own_statement is not a link/],
+  ['own_statement emptied', (f) => { f.data.rows[0].own_statement = ''; }, /own_statement is not a link/],
+  ['own_statement set to null', (f) => { f.data.rows[0].own_statement = null; }, /own_statement is not a link/],
+  ['own_statement as a list', (f) => { f.data.rows[0].own_statement = [f.data.rows[0].own_statement]; }, /own_statement is not a link/],
+  ['own_statement points at a row of another runner', (f) => { f.data.rows[0].own_statement = f.data.rows[1].url; }, /own_statement points at comment 1000000002, which is by runner-two, not by runner-one/],
+  ['own_statement points at a considered comment of another author', (f) => { f.data.rows[0].own_statement = f.considered.comments[1].url; }, /own_statement points at comment 1000000004, which is by suite-owner, not by runner-one/],
+  ['own_statement points at a comment this index has not classified', (f) => { f.data.rows[0].own_statement = f.data.rows[0].own_statement.replace('1000000003', '1000000009'); }, /own_statement points at comment 1000000009, which this index has not classified/],
 ];
 
 for (const [name, plant, expected] of faults) {
@@ -155,6 +168,35 @@ for (const [name, plant, expected] of faults) {
     assert.ok(errors.some((e) => expected.test(e)), `not noticed; errors were: ${JSON.stringify(errors)}`);
   });
 }
+
+test('commentIdFromUrl accepts only the exact link to a comment of this issue', () => {
+  const ok = 'https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417230174';
+  assert.equal(commentIdFromUrl(ok), '7417230174');
+  const bad = [ok + ' ', ' ' + ok, ok + '/', ok.replace('https', 'http'), ok.replace('issues/4', 'issues/5'), ok.replace('/tsc/', '/x402/'),
+    ok.replace('github.com', 'example.com'), ok.replace('7417230174', '12345'), ok.replace('7417230174', '7417230174999999'),
+    'issuecomment-7417230174', '', null, undefined, 5, [ok], {}];
+  for (const b of bad) assert.equal(commentIdFromUrl(b), null, JSON.stringify(b));
+});
+
+test('own_statement may link to a considered comment of the same runner', () => {
+  const f = fixture();
+  const url = 'https://github.com/x402-foundation/tsc/issues/4#issuecomment-1000000006';
+  f.considered.comments.push({ comment_id: '1000000006', url, date: '2026-10-05T10:00:00Z', author: 'runner-one', class: 'C', reason: 'a statement, no run' });
+  f.data.source.comments_read = 6;
+  f.data.source.newest_comment_id = '1000000006';
+  f.data.rows[2].own_statement = url;
+  f.expectedIndex = renderIndex(f.data);
+  f.index = f.expectedIndex;
+  assert.deepEqual(checkData(f), []);
+});
+
+test('the README documents every field of a row and has a changelog line for every version', () => {
+  const readme = fs.readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  for (const k of ROW_KEYS) assert.ok(readme.includes('`' + k + '`'), `README does not document ${k}`);
+  for (const v of VERSIONS) assert.ok(readme.includes(`- ${v.split(' ')[0]}, `), `README changelog has no line for ${v}`);
+  // the newest version in the code is the one the changelog lists first
+  assert.equal(/^- (v[0-9.]+), /m.exec(readme)[1], VERSIONS[VERSIONS.length - 1].split(' ')[0]);
+});
 
 test('an edited comment is reported as edited, not hidden', async () => {
   const f = fixture();

@@ -24,100 +24,102 @@ Figures and pins are kept in data/runs.json. They are what the comment holds, no
 
 ## All rows
 
-| Date (UTC) | Runner | Addressed to | Comment | Note |
-|---|---|---|---|---|
-| 2026-09-24 | robertolocatelli81-dev | babyblueviper1 | [5810541362](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5810541362) |  |
-| 2026-09-25 | StillOSdev | babyblueviper1 | [5841204720](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5841204720) |  |
-| 2026-09-26 | TKCollective | stillmarcus24 | [5843190019](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5843190019) |  |
-| 2026-09-26 | babyblueviper1 | TKCollective | [5844019728](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5844019728) |  |
-| 2026-09-29 | babyblueviper1 | TKCollective | [5881946061](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5881946061) |  |
-| 2026-09-29 | StillOSdev | wowlegend | [5882009277](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5882009277) |  |
-| 2026-10-03 | TKCollective | babyblueviper1 | [5965443918](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5965443918) | see note |
-| 2026-10-03 | babyblueviper1 | TKCollective | [5969811279](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5969811279) |  |
-| 2026-10-04 | babyblueviper1 | nonlinearity | [5984471929](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929) |  |
-| 2026-10-04 | Tetsurohhori | babyblueviper1 | [5985409120](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5985409120) |  |
-| 2026-10-05 | babyblueviper1 | nonlinearity | [5986313120](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5986313120) |  |
-| 2026-10-05 | Tetsurohhori | babyblueviper1 | [5995291752](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5995291752) |  |
-| 2026-10-06 | robertolocatelli81-dev | - | [6015635502](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6015635502) |  |
-| 2026-10-06 | babyblueviper1 | robertolocatelli81-dev | [6018192818](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6018192818) |  |
-| 2026-10-06 | robertolocatelli81-dev | babyblueviper1 | [6021997316](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6021997316) |  |
-| 2026-10-06 | babyblueviper1 | robertolocatelli81-dev | [6022787726](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6022787726) |  |
-| 2026-10-06 | babyblueviper1 | robertolocatelli81-dev | [6023182449](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023182449) |  |
-| 2026-10-06 | robertolocatelli81-dev | - | [6023275339](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023275339) |  |
-| 2026-10-06 | robertolocatelli81-dev | babyblueviper1 | [6023397615](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023397615) |  |
-| 2026-10-07 | robertolocatelli81-dev | TKCollective | [6031574405](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6031574405) |  |
-| 2026-10-07 | babyblueviper1 | robertolocatelli81-dev | [6034322483](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6034322483) |  |
-| 2026-10-07 | robertolocatelli81-dev | babyblueviper1 | [6036265979](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6036265979) |  |
-| 2026-10-07 | Tetsurohhori | TKCollective | [6038753338](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6038753338) |  |
-| 2026-10-11 | babyblueviper1 | actaseal | [6113338510](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6113338510) |  |
-| 2026-10-11 | babyblueviper1 | actaseal | [6113531402](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6113531402) |  |
-| 2026-10-12 | babyblueviper1 | actaseal | [6115924633](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6115924633) |  |
-| 2026-10-12 | robertolocatelli81-dev | babyblueviper1 | [6117080837](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6117080837) |  |
-| 2026-10-12 | babyblueviper1 | robertolocatelli81-dev | [6117148383](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6117148383) |  |
-| 2026-10-12 | Tetsurohhori | babyblueviper1 | [6126498724](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126498724) |  |
-| 2026-10-12 | babyblueviper1 | Tetsurohhori | [6129835954](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6129835954) |  |
-| 2026-10-12 | Tetsurohhori | babyblueviper1 | [6134569800](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6134569800) |  |
-| 2026-10-13 | robertolocatelli81-dev | babyblueviper1 | [6135077808](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6135077808) |  |
-| 2026-10-13 | actaseal | robertolocatelli81-dev | [6135161184](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6135161184) |  |
-| 2026-10-13 | babyblueviper1 | Tetsurohhori | [6138162676](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6138162676) |  |
-| 2026-10-13 | babyblueviper1 | stillmarcus24 | [6139080249](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6139080249) |  |
-| 2026-10-14 | robertolocatelli81-dev | babyblueviper1 | [6161579639](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6161579639) |  |
-| 2026-10-15 | TKCollective | - | [6184705521](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6184705521) |  |
-| 2026-10-15 | babyblueviper1 | TKCollective | [6188318669](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6188318669) |  |
-| 2026-10-15 | Tetsurohhori | babyblueviper1 | [6204152019](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6204152019) |  |
-| 2026-10-16 | actaseal | - | [6208364268](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6208364268) |  |
-| 2026-10-16 | babyblueviper1 | actaseal | [6208498404](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6208498404) |  |
-| 2026-10-17 | babyblueviper1 | maximusrufus | [6239932667](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6239932667) |  |
-| 2026-10-18 | babyblueviper1 | maximusrufus | [6243754562](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6243754562) |  |
-| 2026-10-18 | Tetsurohhori | maximusrufus | [6244943187](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6244943187) |  |
-| 2026-10-18 | babyblueviper1 | Tetsurohhori | [6245277513](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6245277513) |  |
-| 2026-10-18 | robertolocatelli81-dev | maximusrufus | [6248668457](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6248668457) |  |
-| 2026-10-18 | robertolocatelli81-dev | maximusrufus | [6253166277](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6253166277) |  |
-| 2026-10-18 | babyblueviper1 | - | [6256653354](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6256653354) |  |
-| 2026-10-19 | maximusrufus | babyblueviper1 | [6256874938](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6256874938) |  |
-| 2026-10-19 | Tetsurohhori | maximusrufus | [6268697252](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6268697252) |  |
-| 2026-10-19 | babyblueviper1 | - | [6272478702](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6272478702) |  |
-| 2026-10-19 | robertolocatelli81-dev | maximusrufus | [6273776268](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6273776268) |  |
-| 2026-10-20 | Tetsurohhori | maximusrufus | [6303226273](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6303226273) |  |
-| 2026-10-21 | robertolocatelli81-dev | maximusrufus | [6309030276](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6309030276) |  |
-| 2026-10-21 | babyblueviper1 | maximusrufus | [6321173684](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321173684) |  |
-| 2026-10-21 | maximusrufus | babyblueviper1 | [6321519766](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321519766) |  |
-| 2026-10-21 | robertolocatelli81-dev | maximusrufus | [6322918063](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6322918063) |  |
-| 2026-10-21 | Tetsurohhori | maximusrufus | [6327691458](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6327691458) |  |
-| 2026-10-22 | robertolocatelli81-dev | Tetsurohhori | [6330875448](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6330875448) |  |
-| 2026-10-22 | maximusrufus | Tetsurohhori | [6345601340](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6345601340) |  |
-| 2026-10-22 | babyblueviper1 | maximusrufus | [6352331928](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928) |  |
-| 2026-10-23 | StillOSdev | babyblueviper1 | [6355207878](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6355207878) |  |
-| 2026-10-23 | maximusrufus | babyblueviper1 | [6356269524](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6356269524) |  |
-| 2026-10-23 | Tetsurohhori | maximusrufus | [6365127487](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6365127487) |  |
-| 2026-10-24 | actaseal | maximusrufus | [6379046767](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6379046767) |  |
-| 2026-10-25 | babyblueviper1 | maximusrufus | [6404475210](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6404475210) |  |
-| 2026-10-27 | maximusrufus | actaseal | [6449737803](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6449737803) |  |
-| 2026-10-27 | Tetsurohhori | maximusrufus | [6455792222](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6455792222) |  |
-| 2026-10-28 | babyblueviper1 | maximusrufus | [6459005403](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6459005403) |  |
-| 2026-10-28 | Tetsurohhori | maximusrufus | [6468881305](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6468881305) |  |
-| 2026-10-28 | robertolocatelli81-dev | maximusrufus | [6478986452](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6478986452) |  |
-| 2026-10-29 | actaseal | maximusrufus | [6489582400](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6489582400) |  |
-| 2026-11-03 | robertolocatelli81-dev | maximusrufus | [6600345716](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6600345716) |  |
-| 2026-11-04 | ogasurfproject-jpg | - | [6618906442](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6618906442) |  |
-| 2026-11-05 | actaseal | maximusrufus | [6646345722](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646345722) |  |
-| 2026-11-05 | babyblueviper1 | maximusrufus | [6646485643](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646485643) |  |
-| 2026-11-05 | ogasurfproject-jpg | maximusrufus | [6646673603](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646673603) |  |
-| 2026-11-06 | robertolocatelli81-dev | maximusrufus | [6684578096](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6684578096) |  |
-| 2026-11-06 | robertolocatelli81-dev | maximusrufus | [6691305578](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6691305578) |  |
-| 2026-11-07 | Tetsurohhori | maximusrufus | [6700674426](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6700674426) |  |
-| 2026-11-07 | robertolocatelli81-dev | maximusrufus | [6709734788](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6709734788) |  |
-| 2026-11-10 | robertolocatelli81-dev | maximusrufus | [6763469305](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6763469305) |  |
-| 2026-11-10 | babyblueviper1 | maximusrufus | [6764598244](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6764598244) |  |
-| 2026-11-10 | ogasurfproject-jpg | nonlinearity | [6765044198](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198) |  |
-| 2026-11-10 | babyblueviper1 | maximusrufus | [6767950559](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6767950559) |  |
-| 2026-11-10 | robertolocatelli81-dev | maximusrufus | [6779379335](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6779379335) |  |
-| 2026-11-10 | nonlinearity | maximusrufus | [6781333569](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6781333569) |  |
-| 2026-11-13 | actaseal | maximusrufus | [6853868251](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6853868251) |  |
-| 2026-11-24 | robertolocatelli81-dev | astrogilda | [7147264618](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7147264618) |  |
-| 2026-12-02 | babyblueviper1 | - | [7353166965](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965) |  |
-| 2026-12-04 | StillOSdev | holistis | [7412391146](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7412391146) |  |
-| 2026-12-04 | robertolocatelli81-dev | holistis | [7414667510](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510) | see note |
+The column Own statement links to the runner's own account of what they had opened before the run, where the runner gave one. We do not write it, repeat it or weigh it.
+
+| Date (UTC) | Runner | Addressed to | Comment | Own statement | Note |
+|---|---|---|---|---|---|
+| 2026-09-24 | robertolocatelli81-dev | babyblueviper1 | [5810541362](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5810541362) | - |  |
+| 2026-09-25 | StillOSdev | babyblueviper1 | [5841204720](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5841204720) | - |  |
+| 2026-09-26 | TKCollective | stillmarcus24 | [5843190019](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5843190019) | - |  |
+| 2026-09-26 | babyblueviper1 | TKCollective | [5844019728](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5844019728) | - |  |
+| 2026-09-29 | babyblueviper1 | TKCollective | [5881946061](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5881946061) | - |  |
+| 2026-09-29 | StillOSdev | wowlegend | [5882009277](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5882009277) | - |  |
+| 2026-10-03 | TKCollective | babyblueviper1 | [5965443918](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5965443918) | - | see note |
+| 2026-10-03 | babyblueviper1 | TKCollective | [5969811279](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5969811279) | - |  |
+| 2026-10-04 | babyblueviper1 | nonlinearity | [5984471929](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929) | - |  |
+| 2026-10-04 | Tetsurohhori | babyblueviper1 | [5985409120](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5985409120) | - |  |
+| 2026-10-05 | babyblueviper1 | nonlinearity | [5986313120](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5986313120) | - |  |
+| 2026-10-05 | Tetsurohhori | babyblueviper1 | [5995291752](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5995291752) | - |  |
+| 2026-10-06 | robertolocatelli81-dev | - | [6015635502](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6015635502) | - |  |
+| 2026-10-06 | babyblueviper1 | robertolocatelli81-dev | [6018192818](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6018192818) | - |  |
+| 2026-10-06 | robertolocatelli81-dev | babyblueviper1 | [6021997316](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6021997316) | - |  |
+| 2026-10-06 | babyblueviper1 | robertolocatelli81-dev | [6022787726](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6022787726) | - |  |
+| 2026-10-06 | babyblueviper1 | robertolocatelli81-dev | [6023182449](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023182449) | - |  |
+| 2026-10-06 | robertolocatelli81-dev | - | [6023275339](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023275339) | - |  |
+| 2026-10-06 | robertolocatelli81-dev | babyblueviper1 | [6023397615](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6023397615) | - |  |
+| 2026-10-07 | robertolocatelli81-dev | TKCollective | [6031574405](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6031574405) | - |  |
+| 2026-10-07 | babyblueviper1 | robertolocatelli81-dev | [6034322483](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6034322483) | - |  |
+| 2026-10-07 | robertolocatelli81-dev | babyblueviper1 | [6036265979](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6036265979) | - |  |
+| 2026-10-07 | Tetsurohhori | TKCollective | [6038753338](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6038753338) | - |  |
+| 2026-10-11 | babyblueviper1 | actaseal | [6113338510](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6113338510) | - |  |
+| 2026-10-11 | babyblueviper1 | actaseal | [6113531402](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6113531402) | - |  |
+| 2026-10-12 | babyblueviper1 | actaseal | [6115924633](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6115924633) | - |  |
+| 2026-10-12 | robertolocatelli81-dev | babyblueviper1 | [6117080837](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6117080837) | - |  |
+| 2026-10-12 | babyblueviper1 | robertolocatelli81-dev | [6117148383](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6117148383) | - |  |
+| 2026-10-12 | Tetsurohhori | babyblueviper1 | [6126498724](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126498724) | - |  |
+| 2026-10-12 | babyblueviper1 | Tetsurohhori | [6129835954](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6129835954) | - |  |
+| 2026-10-12 | Tetsurohhori | babyblueviper1 | [6134569800](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6134569800) | - |  |
+| 2026-10-13 | robertolocatelli81-dev | babyblueviper1 | [6135077808](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6135077808) | - |  |
+| 2026-10-13 | actaseal | robertolocatelli81-dev | [6135161184](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6135161184) | - |  |
+| 2026-10-13 | babyblueviper1 | Tetsurohhori | [6138162676](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6138162676) | - |  |
+| 2026-10-13 | babyblueviper1 | stillmarcus24 | [6139080249](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6139080249) | - |  |
+| 2026-10-14 | robertolocatelli81-dev | babyblueviper1 | [6161579639](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6161579639) | - |  |
+| 2026-10-15 | TKCollective | - | [6184705521](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6184705521) | - |  |
+| 2026-10-15 | babyblueviper1 | TKCollective | [6188318669](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6188318669) | - |  |
+| 2026-10-15 | Tetsurohhori | babyblueviper1 | [6204152019](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6204152019) | - |  |
+| 2026-10-16 | actaseal | - | [6208364268](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6208364268) | - |  |
+| 2026-10-16 | babyblueviper1 | actaseal | [6208498404](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6208498404) | - |  |
+| 2026-10-17 | babyblueviper1 | maximusrufus | [6239932667](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6239932667) | - |  |
+| 2026-10-18 | babyblueviper1 | maximusrufus | [6243754562](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6243754562) | - |  |
+| 2026-10-18 | Tetsurohhori | maximusrufus | [6244943187](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6244943187) | - |  |
+| 2026-10-18 | babyblueviper1 | Tetsurohhori | [6245277513](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6245277513) | - |  |
+| 2026-10-18 | robertolocatelli81-dev | maximusrufus | [6248668457](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6248668457) | - |  |
+| 2026-10-18 | robertolocatelli81-dev | maximusrufus | [6253166277](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6253166277) | - |  |
+| 2026-10-18 | babyblueviper1 | - | [6256653354](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6256653354) | - |  |
+| 2026-10-19 | maximusrufus | babyblueviper1 | [6256874938](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6256874938) | - |  |
+| 2026-10-19 | Tetsurohhori | maximusrufus | [6268697252](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6268697252) | - |  |
+| 2026-10-19 | babyblueviper1 | - | [6272478702](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6272478702) | - |  |
+| 2026-10-19 | robertolocatelli81-dev | maximusrufus | [6273776268](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6273776268) | - |  |
+| 2026-10-20 | Tetsurohhori | maximusrufus | [6303226273](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6303226273) | - |  |
+| 2026-10-21 | robertolocatelli81-dev | maximusrufus | [6309030276](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6309030276) | - |  |
+| 2026-10-21 | babyblueviper1 | maximusrufus | [6321173684](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321173684) | - |  |
+| 2026-10-21 | maximusrufus | babyblueviper1 | [6321519766](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6321519766) | - |  |
+| 2026-10-21 | robertolocatelli81-dev | maximusrufus | [6322918063](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6322918063) | - |  |
+| 2026-10-21 | Tetsurohhori | maximusrufus | [6327691458](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6327691458) | - |  |
+| 2026-10-22 | robertolocatelli81-dev | Tetsurohhori | [6330875448](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6330875448) | - |  |
+| 2026-10-22 | maximusrufus | Tetsurohhori | [6345601340](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6345601340) | - |  |
+| 2026-10-22 | babyblueviper1 | maximusrufus | [6352331928](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928) | - |  |
+| 2026-10-23 | StillOSdev | babyblueviper1 | [6355207878](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6355207878) | - |  |
+| 2026-10-23 | maximusrufus | babyblueviper1 | [6356269524](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6356269524) | - |  |
+| 2026-10-23 | Tetsurohhori | maximusrufus | [6365127487](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6365127487) | - |  |
+| 2026-10-24 | actaseal | maximusrufus | [6379046767](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6379046767) | - |  |
+| 2026-10-25 | babyblueviper1 | maximusrufus | [6404475210](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6404475210) | - |  |
+| 2026-10-27 | maximusrufus | actaseal | [6449737803](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6449737803) | - |  |
+| 2026-10-27 | Tetsurohhori | maximusrufus | [6455792222](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6455792222) | - |  |
+| 2026-10-28 | babyblueviper1 | maximusrufus | [6459005403](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6459005403) | - |  |
+| 2026-10-28 | Tetsurohhori | maximusrufus | [6468881305](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6468881305) | - |  |
+| 2026-10-28 | robertolocatelli81-dev | maximusrufus | [6478986452](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6478986452) | - |  |
+| 2026-10-29 | actaseal | maximusrufus | [6489582400](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6489582400) | - |  |
+| 2026-11-03 | robertolocatelli81-dev | maximusrufus | [6600345716](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6600345716) | - |  |
+| 2026-11-04 | ogasurfproject-jpg | - | [6618906442](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6618906442) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6618906442) |  |
+| 2026-11-05 | actaseal | maximusrufus | [6646345722](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646345722) | - |  |
+| 2026-11-05 | babyblueviper1 | maximusrufus | [6646485643](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646485643) | - |  |
+| 2026-11-05 | ogasurfproject-jpg | maximusrufus | [6646673603](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646673603) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6646673603) |  |
+| 2026-11-06 | robertolocatelli81-dev | maximusrufus | [6684578096](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6684578096) | - |  |
+| 2026-11-06 | robertolocatelli81-dev | maximusrufus | [6691305578](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6691305578) | - |  |
+| 2026-11-07 | Tetsurohhori | maximusrufus | [6700674426](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6700674426) | - |  |
+| 2026-11-07 | robertolocatelli81-dev | maximusrufus | [6709734788](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6709734788) | - |  |
+| 2026-11-10 | robertolocatelli81-dev | maximusrufus | [6763469305](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6763469305) | - |  |
+| 2026-11-10 | babyblueviper1 | maximusrufus | [6764598244](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6764598244) | - |  |
+| 2026-11-10 | ogasurfproject-jpg | nonlinearity | [6765044198](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198) |  |
+| 2026-11-10 | babyblueviper1 | maximusrufus | [6767950559](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6767950559) | - |  |
+| 2026-11-10 | robertolocatelli81-dev | maximusrufus | [6779379335](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6779379335) | - |  |
+| 2026-11-10 | nonlinearity | maximusrufus | [6781333569](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6781333569) | - |  |
+| 2026-11-13 | actaseal | maximusrufus | [6853868251](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6853868251) | - |  |
+| 2026-11-24 | robertolocatelli81-dev | astrogilda | [7147264618](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7147264618) | - |  |
+| 2026-12-02 | babyblueviper1 | - | [7353166965](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965) | - |  |
+| 2026-12-04 | StillOSdev | holistis | [7412391146](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7412391146) | - |  |
+| 2026-12-04 | robertolocatelli81-dev | holistis | [7414667510](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510) | - | see note |
 
 ## Notes
 

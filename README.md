@@ -34,9 +34,12 @@ The index does not tell apart a run by an outside implementer from a run that a 
 | `pins` | Commit-like tokens (7 to 40 hex characters with a letter and a digit) in the comment, exactly as the script finds them, plus a version number where that is the only pin. Some of them are file hashes rather than commits. |
 | `body_sha256` | SHA-256 of the comment body as the GitHub API returns it (`GET /repos/x402-foundation/tsc/issues/comments/{id}`). It lets anyone see when a comment was edited later. We keep no copy of anyone's comment; the reasons in data/considered.json may quote a few words of one. |
 | `note` | Present when a row needs a remark. It is text written by us, and the scripts do not check it against anything. |
+| `own_statement` | Present when the runner asked for it. A link to a comment of this issue that the runner wrote, in which they say what they had or had not opened before the run. The runner chooses the link; we do not fill it in, repeat it or weigh it. The scripts check that the link is the exact link to a comment of this issue that this index lists and that the same runner wrote. They do not read what the statement says. |
 | `listed_since` | The version of this index in which the row first appeared. |
 
 There is no result column on purpose: runs get re-scored as suites change, and the comment, not this table, is where a figure and its history live.
+
+A statement is easier to compare with others when it says when the verdicts were frozen, gives a SHA-256 of the frozen verdicts, and names what had been opened before the freeze. This is a suggestion and not a rule, and a row without a statement is not worse. The three statements that ogasurfproject-jpg linked each give these three things.
 
 ## What this index does not show
 
@@ -45,7 +48,7 @@ There is no result column on purpose: runs get re-scored as suites change, and t
 - We re-ran nothing. A row says that a comment reporting a run exists, with the fields above. It does not say the run is right.
 - A row is a comment, not a run. A comment may report several runs, and a later comment may correct an earlier one.
 - The recorded figures and pins are what the comment holds, not scores. They include results that the runner quotes from others, controls, and other numbers written as a/b.
-- Runners often state limits of their own run in the comment, for example that they had read the other side's README first. Those statements stay in the comments. This index neither repeats nor weighs them, except where a row carries a note.
+- Runners often state limits of their own run in the comment, for example that they had read the other side's README first. Those statements stay in the comments. This index neither repeats nor weighs them, except where a row carries a note, and except that a row can link to the statement (`own_statement`), as a link only.
 
 ## Checked by others
 
@@ -72,6 +75,7 @@ In CI the offline tests run on Node 20 and 24. The online check is a separate jo
 ## Adding, removing or correcting a row
 
 - A runner who has a missing run can post the link in issue 4 or open an issue here. The row is added if it meets the rule; if it does not, the reason is written in data/considered.json. If the comment lacked a pin, the runner can post a new comment that names the run and its pin. That new comment becomes the row, and the old one stays in data/considered.json with that reason.
+- A runner who wants `own_statement` on a row can post the link in issue 4 or open an issue here. The link must be to a comment of issue 4 that the runner wrote. If the statement is somewhere else, the runner can post a comment in issue 4 that holds it or links to it; that comment is then listed in data/considered.json and can be linked.
 - A runner can ask for their own rows to be removed or reworded, here or in issue 4. Such a request is followed.
 - Anyone who finds a wrong row can open an issue.
 
@@ -79,6 +83,7 @@ Corrections are made in public. The old text stays visible: in the git history, 
 
 ## Changelog
 
+- v1.2, 4 December 2026. New optional field `own_statement` on a row: a link to the runner's own account of what they had opened before the run, as a link only. ogasurfproject-jpg asked for it on three rows (6618906442, 6646673603, 6765044198) and gave the links, which point at the three row comments themselves. Two comments came in after the snapshot of v1.1, so the snapshot is now 311 comments: our own reply announcing v1.1 and the comment with the three links, both class C. No row was added.
 - v1.1, 4 December 2026. Eight comments came in after the snapshot of v1, so the snapshot is now 309 comments. Two are rows: 7412391146 (StillOSdev, a replay at a pinned commit that gives the pin missing from comment 6138751809) and 7414667510 (robertolocatelli81-dev, a replay at tag v0.1.0 that gives the pin missing from comment 5884076766). The two earlier comments stay in data/considered.json with a changed reason, because the rule asks that the comment itself names the pin. One new comment is class B (7413860204, which repeats the figures of 7412391146 from a public copy) and five are class C.
 - v1, 4 December 2026. Read all 301 comments of the issue one by one, with the rule above written down first. Added the 7 rows that babyblueviper1 and Tetsurohhori pointed out and 32 more that meet the rule, 90 rows in all. Two v0 rows moved to class B because they name only a pull request (comments 5884076766 and 5901161665). One addressee corrected: comment 6449737803 was listed in v0 with no addressee; its first mention is actaseal. Old text: "2026-10-27 | maximusrufus | - | 6449737803". The v0 comment in issue 4 remains as it was posted.
 - v0, 3 December 2026. Posted as a comment in issue 4: 53 rows found by a script. The doubtful ones were read, and five that were thanks, a proposal or an audit were left out.
