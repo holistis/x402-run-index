@@ -1776,6 +1776,14 @@
       "author": "holistis",
       "class": "C",
       "reason": "our own reply to babyblueviper1 about the five own_statement links and index v1.2.1; no run"
+    },
+    {
+      "comment_id": "7444413127",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7444413127",
+      "date": "2026-12-05T19:57:40Z",
+      "author": "robertolocatelli81-dev",
+      "class": "C",
+      "reason": "gives twelve own_statement links for their own rows (25 rows in the index; the other 13 left empty); reports no new run"
     }
   ]
 }
