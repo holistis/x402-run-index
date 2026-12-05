@@ -2,7 +2,7 @@
 
 An index of the conformance suite runs that people posted in [x402-foundation/tsc issue 4](https://github.com/x402-foundation/tsc/issues/4). Each row points at one comment. The comment is the source; this repository only says where to look.
 
-It lists 92 comments by 9 runners, posted from 2026-09-24 to 2026-12-04.
+It lists 93 comments by 10 runners, posted from 2026-09-24 to 2026-12-05.
 
 The table is in [INDEX.md](INDEX.md). The data is in [data/runs.json](data/runs.json). At the snapshot of 4 December 2026 (`source` in data/runs.json), every comment of the issue that is not a row is in [data/considered.json](data/considered.json), with a class and a one-line reason.
 
@@ -83,6 +83,7 @@ Corrections are made in public. The old text stays visible: in the git history, 
 
 ## Changelog
 
+- v1.3, 5 December 2026. One new row: 7441892805 (giskard09, 127 of 127 vectors of the x402 acceptance record at 491bd6b9, a clean-room checker that the runner says was frozen before the run). The row meets the rule: it is on issue 4, it reports the runner's own run, it holds figures written a/b and it names a commit. Our own reply 7420559892 is classified as class C. The runner's own account of what was opened first stays in their comment; the index repeats none of it and weighs none of it. Also in v1.3: robertolocatelli81-dev gave `own_statement` links for twelve of their 25 rows (6015635502, 6023275339, 6117080837, 6248668457, 6309030276, 6322918063, 6330875448, 6478986452, 6684578096, 6691305578, 6709734788, 6763469305), each pointing at the row comment itself. They left the other 13 empty, because those comments say nothing in their own text about what was opened first. The comment with the twelve links is class C, so the snapshot is now 316 comments.
 - v1.2.1, 4 December 2026. babyblueviper1 gave `own_statement` links for five of their 31 rows (6239932667, 6245277513, 6321173684, 6459005403, 6646485643), each pointing at the row comment itself. They left the other 26 empty, because those comments say nothing in their own text about what was opened first. Two comments came in after the snapshot of v1.2, so the snapshot is now 313 comments: our reply to ogasurfproject-jpg and the comment with the five links, both class C. No row was added.
 - v1.2, 4 December 2026. New optional field `own_statement` on a row: a link to the runner's own account of what they had opened before the run, as a link only. ogasurfproject-jpg asked for it on three rows (6618906442, 6646673603, 6765044198) and gave the links, which point at the three row comments themselves. Two comments came in after the snapshot of v1.1, so the snapshot is now 311 comments: our own reply announcing v1.1 and the comment with the three links, both class C. No row was added.
 - v1.1, 4 December 2026. Eight comments came in after the snapshot of v1, so the snapshot is now 309 comments. Two are rows: 7412391146 (StillOSdev, a replay at a pinned commit that gives the pin missing from comment 6138751809) and 7414667510 (robertolocatelli81-dev, a replay at tag v0.1.0 that gives the pin missing from comment 5884076766). The two earlier comments stay in data/considered.json with a changed reason, because the rule asks that the comment itself names the pin. One new comment is class B (7413860204, which repeats the figures of 7412391146 from a public copy) and five are class C.
