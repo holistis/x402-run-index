@@ -2,9 +2,9 @@
   "source": {
     "repository": "x402-foundation/tsc",
     "issue": 4,
-    "fetched": "2026-12-05",
-    "comments_read": 316,
-    "newest_comment_id": "7444413127"
+    "fetched": "2026-12-06",
+    "comments_read": 318,
+    "newest_comment_id": "7448096985"
   },
   "rows": [
     {
@@ -593,6 +593,7 @@
         "0496d58"
       ],
       "body_sha256": "8d0b6f85a748d12104c47a0f5f549c251de8f3ef1a9999d9caf5d5e87dd3830e",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6126498724",
       "listed_since": "v1 (2026-12-04)"
     },
     {
@@ -630,6 +631,7 @@
         "36b9c65"
       ],
       "body_sha256": "7ca9cde74141ed9c0267857e5c025d1ce823ccbfeb428a3a7b0db4e0e883f991",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6134569800",
       "listed_since": "v1 (2026-12-04)"
     },
     {
@@ -790,6 +792,7 @@
         "f3e1753"
       ],
       "body_sha256": "87a734811745a8cebb2cc996f29af8b9b1f0adb9e75598d575a6d34f85d5d9da",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6204152019",
       "listed_since": "v0 (2026-12-03)"
     },
     {
@@ -886,6 +889,7 @@
         "4f6cf49"
       ],
       "body_sha256": "3f1001e725accb1df3230a31414ed82a3e303d2ca520a5df08b1845c533b41ac",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6244943187",
       "listed_since": "v0 (2026-12-03)"
     },
     {
@@ -996,6 +1000,7 @@
         "e691785"
       ],
       "body_sha256": "52efca0c117744767234f829714c02eefc5285b6a998a0a062879e11be6fb3a9",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6268697252",
       "listed_since": "v0 (2026-12-03)"
     },
     {
@@ -1049,6 +1054,7 @@
         "2c1979a"
       ],
       "body_sha256": "1aa302d124eee27d472a0e0c476fa11a1ac9b66bcf17a0ddc692a919ee448bbe",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6303226273",
       "listed_since": "v0 (2026-12-03)"
     },
     {
@@ -1142,6 +1148,7 @@
         "8c210d1"
       ],
       "body_sha256": "7519e17a9e0a1922b13e96a166f273d54f6397c301ffe93435b0e77f498d64fb",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6327691458",
       "listed_since": "v1 (2026-12-04)"
     },
     {
@@ -1250,6 +1257,7 @@
         "dda8b4f"
       ],
       "body_sha256": "b17bdebdf01daa97b3c09a095f960792e0d9e276bca67bb2fb6915471c4281de",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6365127487",
       "listed_since": "v1 (2026-12-04)"
     },
     {
@@ -1322,6 +1330,7 @@
         "9cc7362"
       ],
       "body_sha256": "54f1b1715ee050e83138ae7bf23c6857c802de04959be5f481d0a9b573b6a191",
+      "own_statement": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-6455792222",
       "listed_since": "v0 (2026-12-03)"
     },
     {
