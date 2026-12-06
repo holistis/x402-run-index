@@ -37,7 +37,7 @@ The column Own statement links to the runner's own account of what they had open
 | 2026-09-29 | StillOSdev | wowlegend | [5882009277](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5882009277) | - |  |
 | 2026-10-03 | TKCollective | babyblueviper1 | [5965443918](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5965443918) | - | see note |
 | 2026-10-03 | babyblueviper1 | TKCollective | [5969811279](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5969811279) | - |  |
-| 2026-10-04 | babyblueviper1 | nonlinearity | [5984471929](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929) | - |  |
+| 2026-10-04 | babyblueviper1 | nonlinearity | [5984471929](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5984471929) |  |
 | 2026-10-04 | Tetsurohhori | babyblueviper1 | [5985409120](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5985409120) | - |  |
 | 2026-10-05 | babyblueviper1 | nonlinearity | [5986313120](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5986313120) | - |  |
 | 2026-10-05 | Tetsurohhori | babyblueviper1 | [5995291752](https://github.com/x402-foundation/tsc/issues/4#issuecomment-5995291752) | - |  |
@@ -89,7 +89,7 @@ The column Own statement links to the runner's own account of what they had open
 | 2026-10-21 | Tetsurohhori | maximusrufus | [6327691458](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6327691458) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6327691458) |  |
 | 2026-10-22 | robertolocatelli81-dev | Tetsurohhori | [6330875448](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6330875448) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6330875448) |  |
 | 2026-10-22 | maximusrufus | Tetsurohhori | [6345601340](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6345601340) | - |  |
-| 2026-10-22 | babyblueviper1 | maximusrufus | [6352331928](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928) | - |  |
+| 2026-10-22 | babyblueviper1 | maximusrufus | [6352331928](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6352331928) |  |
 | 2026-10-23 | StillOSdev | babyblueviper1 | [6355207878](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6355207878) | - |  |
 | 2026-10-23 | maximusrufus | babyblueviper1 | [6356269524](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6356269524) | - |  |
 | 2026-10-23 | Tetsurohhori | maximusrufus | [6365127487](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6365127487) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6365127487) |  |
@@ -111,14 +111,14 @@ The column Own statement links to the runner's own account of what they had open
 | 2026-11-07 | Tetsurohhori | maximusrufus | [6700674426](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6700674426) | - |  |
 | 2026-11-07 | robertolocatelli81-dev | maximusrufus | [6709734788](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6709734788) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6709734788) |  |
 | 2026-11-10 | robertolocatelli81-dev | maximusrufus | [6763469305](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6763469305) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6763469305) |  |
-| 2026-11-10 | babyblueviper1 | maximusrufus | [6764598244](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6764598244) | - |  |
+| 2026-11-10 | babyblueviper1 | maximusrufus | [6764598244](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6764598244) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6764598244) |  |
 | 2026-11-10 | ogasurfproject-jpg | nonlinearity | [6765044198](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6765044198) |  |
-| 2026-11-10 | babyblueviper1 | maximusrufus | [6767950559](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6767950559) | - |  |
+| 2026-11-10 | babyblueviper1 | maximusrufus | [6767950559](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6767950559) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6767950559) |  |
 | 2026-11-10 | robertolocatelli81-dev | maximusrufus | [6779379335](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6779379335) | - |  |
 | 2026-11-10 | nonlinearity | maximusrufus | [6781333569](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6781333569) | - |  |
 | 2026-11-13 | actaseal | maximusrufus | [6853868251](https://github.com/x402-foundation/tsc/issues/4#issuecomment-6853868251) | - |  |
 | 2026-11-24 | robertolocatelli81-dev | astrogilda | [7147264618](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7147264618) | - |  |
-| 2026-12-02 | babyblueviper1 | - | [7353166965](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965) | - |  |
+| 2026-12-02 | babyblueviper1 | - | [7353166965](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965) |  |
 | 2026-12-04 | StillOSdev | holistis | [7412391146](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7412391146) | - |  |
 | 2026-12-04 | robertolocatelli81-dev | holistis | [7414667510](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510) | - | see note |
 | 2026-12-05 | giskard09 | - | [7441892805](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805) | - | see note |
