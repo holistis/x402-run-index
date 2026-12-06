@@ -1784,6 +1784,22 @@
       "author": "robertolocatelli81-dev",
       "class": "C",
       "reason": "gives twelve own_statement links for their own rows (25 rows in the index; the other 13 left empty); reports no new run"
+    },
+    {
+      "comment_id": "7445103168",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7445103168",
+      "date": "2026-12-05T20:46:52Z",
+      "author": "holistis",
+      "class": "C",
+      "reason": "our own reply to giskard09 and robertolocatelli81-dev about row 7441892805 and the twelve own_statement links, index v1.3; no run"
+    },
+    {
+      "comment_id": "7448096985",
+      "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7448096985",
+      "date": "2026-12-06T00:06:57Z",
+      "author": "Tetsurohhori",
+      "class": "C",
+      "reason": "gives nine own_statement links for their own rows (14 rows in the index; the other 5 left empty); reports no new run"
     }
   ]
 }
