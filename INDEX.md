@@ -121,7 +121,7 @@ The column Own statement links to the runner's own account of what they had open
 | 2026-12-02 | babyblueviper1 | - | [7353166965](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7353166965) |  |
 | 2026-12-04 | StillOSdev | holistis | [7412391146](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7412391146) | - |  |
 | 2026-12-04 | robertolocatelli81-dev | holistis | [7414667510](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510) | - | see note |
-| 2026-12-05 | giskard09 | - | [7441892805](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805) | - | see note |
+| 2026-12-05 | giskard09 | - | [7441892805](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805) | [link](https://github.com/x402-foundation/tsc/issues/4#issuecomment-7441892805) | see note |
 
 ## Notes
 
